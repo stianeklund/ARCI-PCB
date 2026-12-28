@@ -14,7 +14,7 @@ All fitted parts have a 3D model. The models of U1, J1 (USB-C), J4, J10 and the 
 
 | # | Point | Why it matters |
 |---|---|---|
-| 1 | **Check U1, U301, U302, U303 and L201 in the JLCPCB placement preview.** Pin 1: U1 top right, U301 bottom left, U302 and U303 top left, seen with the USB socket up. L201 must lie with its long side left to right. The same corners are marked on the board. | The placement angles of these five were assumed, not confirmed. A wrong angle destroys the part. |
+| 1 | **Check U1, U301, U302, U303 and L201 in the JLCPCB placement preview.** Pin 1: U1 top right, U301 bottom left, U302 top left, U303 bottom right, seen with the USB socket up. L201 must lie with its long side left to right. The same corners are marked on the board. | The angles in the CPL file match the LCSC drawings of the parts, but only the preview shows what JLCPCB will do. A wrong angle destroys the part. **CPL files made before this change had U1 and L201 turned by 90 degrees: do not use them.** |
 | 2 | **A second person should review schematic and layout**, above all the ESP32-P4 supplies. | Nobody but the designer has checked it. This board carries the bare chip, so its core supply, flash and crystal are our own work. EMC/radio approval is not covered. |
 | 3 | **Check the cables against the larger board.** It grew 18 mm to the left. That was checked against the solid parts of the enclosure, not against cables. The plugs have also been regrouped: J3, J9, J10 and J11 in one column on the left edge, J5, J7, J8 and J13 in one row, J6 and J4 below them. | The routes drawn for the 45 mm board no longer apply to the moved plugs. Lay all leads out again in the enclosure model; lead 16 (VFO) needed a new path before this change too. |
 | 4 | **Try the display ribbon with a paper strip.** It cannot leave straight forward, the USB plug at main board J2 is there. J10 is now at the new left edge, so the fold differs from the 45 mm board. | The fold also decides which side the contacts face. |
@@ -175,7 +175,7 @@ JLCPCB **JLC04161H-3313**, 1.6 mm, impedance control on, ENIG. The same stackup 
 | Lines | Target | Calculated | Lengths |
 |---|---|---|---|
 | DSI | 100 ohm | 98.2 ohm | D0 31.63/31.61, D1 31.69/31.78, CLK 31.39/31.39 mm; largest difference 0.39 mm (Espressif: 0.76 mm) |
-| OTG and hub USB | 90 ohm | 89.3 ohm | OTG 52.9/54.5 mm with the choke's two sides added and a short branch to R207 on D+, hub 53.2/50.4 mm with branches (12 Mbit/s) |
+| OTG and hub USB | 90 ohm | 89.3 ohm | OTG 52.9/54.5 mm with the choke's two sides added and a short branch to R207 on D+, hub 53.2/49.4 mm with branches (12 Mbit/s) |
 | SDIO to the C5 | 50 ohm | 51.2 ohm | 25.8 to 28.7 mm |
 
 Impedances come from a 2D field solver with an assumed Dk of 4.1. JLCPCB has not confirmed them.
@@ -185,10 +185,11 @@ Impedances come from a 2D field solver with an assumed Dk of 4.1. JLCPCB has not
 | Check | Result |
 |---|---|
 | ERC | 0 errors, 3 warnings: FET symbols stored in flattened form |
-| DRC with JLCPCB 4-layer limits | 0 errors, 0 unconnected, 7 warnings: J1, J5, J7, J10 and J14 have trimmed printing; two printed lines touch (R304 with U303, the name J7 KEY with J8) |
+| DRC with JLCPCB 4-layer limits | 0 errors, 0 unconnected, 6 warnings: J1, J5, J7, J10 and J14 have trimmed printing; the name J7 KEY touches the outline of J8 |
 | Schematic against board | 0 differences |
 | Gerber files against netlist (`gerber_check.py`) | 0 shorts, 0 opens, 0 pads without copper |
-| Release audit (`audit_release.py`) | 0 errors, 0 warnings; 274 parts in both BOM and CPL |
+| Release audit (`audit_release.py`) | 0 errors, 0 warnings; 273 parts in both BOM and CPL |
+| Placement angles against the LCSC drawings | All parts except resistors and capacitors agree, compared pad by pad |
 | Stock on 2026-12-28 | All 78 LCSC part numbers in stock; parts about $25 per board at single-piece prices, without board, assembly and fees; 43 types are "extended" |
 
 Known compromises:
@@ -196,8 +197,10 @@ Known compromises:
 - The crystal Y301 is 10.4 mm from the inductor L101 (rule of thumb: 15 mm).
 - J6 DOT is 6 mm from its ESD part in a straight line and about 11 mm along the trace (target 5 mm). J4 DOWN is 7.8 mm away along the trace.
 - I2S clocks change from the top to the bottom layer near R501 and R502, where the plane beside them is +5V. Ground vias were added 1 to 3 mm away, but no capacitor from +5V to ground.
-- Slow signals still cross gaps between the +3V3 and +5V areas. Hub D+ touches such an edge for about 0.2 mm; at 12 Mbit/s that does not matter.
-- The heat vias in the pads below U1 and U301 are open holes, not filled. Some solder can run into them.
+- Slow signals still cross gaps between the +3V3 and +5V areas. Hub D+ runs about 3 mm over the P4 core supply area and its edge; at 12 Mbit/s that does not matter.
+- The heat vias in the pads below U1 and U301 are not filled. Solder-mask dots of 0.6 mm cover them on top, so that solder does not run in. Filled or capped vias are not needed.
+- U1 pin 41 has one 1 uF capacitor (C337, 1.75 mm away), and no 100 nF or 10 nF beside it. There was no room for them close to the pin.
+- C325 is 5 to 6 mm from U1 pins 75 and 77, and the traces that leave these pins are thin. R323 (4.02k at CSI_REXT) is about 6.5 mm from pin 48.
 - Places for series resistors in the DSI lanes (R401-R406) are kept for tuning.
 - No autorouter was used. The path of every trace and the position of every via were chosen one by one; a script only drew them and measured clearances.
 
@@ -218,10 +221,10 @@ Copper stays 0.29 mm or more from the edge (limit 0.2). Tracks and gaps are 0.12
 
 ## Ordering: JLCPCB solders everything
 
-Files in `fab/`: `ARCI-P4-CHIP_gerbers.zip`, `ARCI-P4-CHIP_BOM.csv`, `ARCI-P4-CHIP_CPL.csv`, `ARCI-P4-CHIP_schematic.pdf`, `ARCI-P4-CHIP_assembly_top.pdf`. BOM and CPL hold all 274 parts, with all through-hole plugs. Not fitted on purpose: J12 and J14 (spare GPIO) and R604 (only for line level). The assembly drawing shows the number of every part.
+Files in `fab/`: `ARCI-P4-CHIP_gerbers.zip`, `ARCI-P4-CHIP_BOM.csv`, `ARCI-P4-CHIP_CPL.csv`, `ARCI-P4-CHIP_schematic.pdf`, `ARCI-P4-CHIP_assembly_top.pdf`. BOM and CPL hold all 273 parts, with all through-hole plugs. Not fitted on purpose: J12 and J14 (spare GPIO) and R604 (only for line level). The assembly drawing shows the number of every part.
 
-1. Check the stock of U1 (ESP32-P4NRW32X, 987) and U301 (ESP32-C5-MINI-1U-N4, 331) first: they are the scarce parts. Numbers from 2026-12-28.
-2. Board: 4 layers, 1.6 mm, ENIG, impedance control on, stackup **JLC04161H-3313**. Do not accept another stackup without new trace widths for USB, DSI and SDIO.
+1. Check the stock of U1 (ESP32-P4NRW32X, 974) and U301 (ESP32-C5-MINI-1U-N4, 312) first: they are the scarce parts. Numbers from 2026-12-28.
+2. Board: 4 layers, 1.6 mm, ENIG, impedance control on, stackup **JLC04161H-3313**. Do not accept another stackup without new trace widths for USB, DSI and SDIO. Via covering: "tented" is enough.
 3. Assembly: top side, **Standard**, with rails, fiducials and tooling holes added by JLCPCB. Leave the edge at J1 free: the USB socket stands 0.8 mm over it.
 4. Order remark: "Please solder all parts, including the through-hole connectors J2-J9 and J13. Add rails on the two long sides. J1 overhangs the board edge by 0.8 mm. U301 is moisture sensitivity level 3."
 5. Choose "confirm parts placement" and check U1, U301, U302, U303, L201 (open point 1), then all other ICs, diodes and plugs.
