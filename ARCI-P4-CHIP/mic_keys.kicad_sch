@@ -1,0 +1,2235 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "d60d2e4a-6e8e-4219-a195-d602b888ecc5") (paper "A3") (title_block (title "Microphone, PTT, paddle and straight key") (date "2026-12-28") (rev "A") (comment 1 "ARCI-P4: ESP32-P4 display and audio board - DRAFT, not for order"))
+(lib_symbols (symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ARCI-P4:MIC_KENWOOD" (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "J" (at -10.16 16.84 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "MIC_KENWOOD" (at -10.16 -16.84 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "MIC_KENWOOD_0_1" (rectangle (start -10.16 15.24) (end 10.16 -15.24) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "MIC_KENWOOD_1_1"
+(pin passive line (at 12.7 12.7 180) (length 2.54) (name "MIC" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 10.16 180) (length 2.54) (name "MIC_GND" (effects (font (size 1.1 1.1)))) (number "4" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 5.08 180) (length 2.54) (name "PTT" (effects (font (size 1.1 1.1)))) (number "5" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 2.54 180) (length 2.54) (name "UP" (effects (font (size 1.1 1.1)))) (number "8" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 0 180) (length 2.54) (name "DOWN" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 -5.08 180) (length 2.54) (name "+8V" (effects (font (size 1.1 1.1)))) (number "7" (effects (font (size 1 1)))))
+(pin no_connect line (at 12.7 -7.62 180) (length 2.54) (name "NC" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))
+(pin passive line (at -2.54 -17.78 90) (length 2.54) (name "GND" (effects (font (size 1.1 1.1)))) (number "6" (effects (font (size 1 1)))))
+(pin passive line (at 0 -17.78 90) (length 2.54) (name "SCREEN" (effects (font (size 1.1 1.1)))) (number "9" (effects (font (size 1 1)))))
+(pin passive line (at 2.54 -17.78 90) (length 2.54) (name "SCREEN" (effects (font (size 1.1 1.1)))) (number "10" (effects (font (size 1 1)))))
+))
+(symbol "power:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_TVS"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode TVS thyrector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_TVS_0_1"
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_TVS_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:FerriteBead"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FerriteBead"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "L ferrite bead inductor filter"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "FerriteBead_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FerriteBead_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ARCI-P4:VMIC_BIAS" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "#PWR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "VMIC_BIAS" (at 0 3.556 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Power net VMIC_BIAS" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "VMIC_BIAS_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))))
+(symbol "VMIC_BIAS_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))
+(symbol "ARCI-P4:+8V_MIC" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "#PWR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+8V_MIC" (at 0 3.556 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Power net +8V_MIC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "+8V_MIC_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))))
+(symbol "+8V_MIC_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))
+(symbol "Diode:BAT54S"
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 2.54 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54S"
+			(at -6.35 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 1.905 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+			(at -3.048 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "schottky diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BAT54S_0_1"
+			(polyline
+				(pts
+					(xy -4.445 1.27) (xy -4.445 -1.27) (xy -2.54 0) (xy -4.445 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 -1.27) (xy -3.175 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -1.905 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.27) (xy -3.175 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 1.27) (xy -1.905 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 0) (xy 1.905 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy 3.81 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.905 1.27) (xy 1.905 -1.27) (xy 3.81 0) (xy 1.905 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.175 -1.27) (xy 3.175 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 1.27) (xy 4.445 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -1.27) (xy 3.175 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -1.27) (xy 3.81 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.445 1.27) (xy 4.445 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "BAT54S_1_1"
+			(pin passive line
+				(at -7.62 0 0)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 5.08)
+				(name "COM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ARCI-P4:+3V3A" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "#PWR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3A" (at 0 3.556 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Power net +3V3A" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "+3V3A_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))))
+(symbol "+3V3A_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))
+(symbol "Transistor_FET:AO3401A"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP0610T"
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/70209/70209.pdf"
+			(at 5.08 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-0.18A Id, -60V Vds, P-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "P-Channel MOSFET"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "AO3401A_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AO3401A_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ARCI-P4:PTT" (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "J" (at -7.62 6.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PTT" (at -7.62 -6.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "PTT_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "PTT_1_1"
+(pin passive line (at 10.16 2.54 180) (length 2.54) (name "PTT" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))
+(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))
+))
+(symbol "ARCI-P4:PADDLE" (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "J" (at -7.62 9.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PADDLE" (at -7.62 -9.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "PADDLE_0_1" (rectangle (start -7.62 7.62) (end 7.62 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "PADDLE_1_1"
+(pin passive line (at 10.16 5.08 180) (length 2.54) (name "DOT" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))
+(pin passive line (at 10.16 2.54 180) (length 2.54) (name "DASH" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1 1)))))
+(pin passive line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))
+))
+(symbol "ARCI-P4:KEY" (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "J" (at -7.62 6.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "KEY" (at -7.62 -6.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "KEY_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "KEY_1_1"
+(pin passive line (at 10.16 2.54 180) (length 2.54) (name "KEY" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))
+(pin passive line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))
+))
+(symbol "ARCI-P4:+3V3" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "#PWR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 0 3.556 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Power net +3V3" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "+3V3_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))(polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))))
+(symbol "+3V3_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))
+(symbol "ARCI-P4:TPD4E05U06" (pin_names (offset 0.8)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at -10.16 11.76 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "TPD4E05U06" (at -10.16 -11.76 0) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "4 channel ESD, 0.5 pF" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(symbol "TPD4E05U06_0_1" (rectangle (start -10.16 10.16) (end 10.16 -10.16) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "TPD4E05U06_1_1"
+(pin passive line (at -12.7 7.62 0) (length 2.54) (name "D1+" (effects (font (size 1.1 1.1)))) (number "1" (effects (font (size 1 1)))))
+(pin passive line (at -12.7 5.08 0) (length 2.54) (name "D1-" (effects (font (size 1.1 1.1)))) (number "2" (effects (font (size 1 1)))))
+(pin passive line (at -12.7 2.54 0) (length 2.54) (name "D2+" (effects (font (size 1.1 1.1)))) (number "4" (effects (font (size 1 1)))))
+(pin passive line (at -12.7 0 0) (length 2.54) (name "D2-" (effects (font (size 1.1 1.1)))) (number "5" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 7.62 180) (length 2.54) (name "NC10" (effects (font (size 1.1 1.1)))) (number "10" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 5.08 180) (length 2.54) (name "NC9" (effects (font (size 1.1 1.1)))) (number "9" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 2.54 180) (length 2.54) (name "NC7" (effects (font (size 1.1 1.1)))) (number "7" (effects (font (size 1 1)))))
+(pin passive line (at 12.7 0 180) (length 2.54) (name "NC6" (effects (font (size 1.1 1.1)))) (number "6" (effects (font (size 1 1)))))
+(pin passive line (at 0 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.1 1.1)))) (number "3" (effects (font (size 1 1)))))
+(pin passive line (at 2.54 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.1 1.1)))) (number "8" (effects (font (size 1 1)))))
+)))
+(junction (at 241.3 226.06) (diameter 0) (color 0 0 0 0) (uuid "28f788db-4f27-42df-af9b-68c7e211143f"))
+(junction (at 190.5 86.36) (diameter 0) (color 0 0 0 0) (uuid "02849358-a57f-4def-93ee-d72b84682d16"))
+(junction (at 236.22 86.36) (diameter 0) (color 0 0 0 0) (uuid "2f152e66-1eaf-4c08-8d89-be6a066ba7c9"))
+(junction (at 264.16 190.5) (diameter 0) (color 0 0 0 0) (uuid "43be5a54-b04c-4d86-a684-26558ac2f2fd"))
+(junction (at 165.1 226.06) (diameter 0) (color 0 0 0 0) (uuid "0736763b-93b0-4aca-9136-ca3dcb883fc6"))
+(junction (at 187.96 226.06) (diameter 0) (color 0 0 0 0) (uuid "343dee61-7c30-4c3f-81e4-f3e8e6c45f84"))
+(junction (at 111.76 226.06) (diameter 0) (color 0 0 0 0) (uuid "30c47d2d-211e-47d2-be26-55aaefda491c"))
+(junction (at 88.9 190.5) (diameter 0) (color 0 0 0 0) (uuid "7ed605ae-f331-4c39-8f30-0c515231eb9a"))
+(junction (at 134.62 50.8) (diameter 0) (color 0 0 0 0) (uuid "77d89f62-3dee-4d19-822d-16de9520b0d8"))
+(junction (at 104.14 50.8) (diameter 0) (color 0 0 0 0) (uuid "b62a0373-8c7d-47e6-8f83-10de1222e884"))
+(junction (at 264.16 226.06) (diameter 0) (color 0 0 0 0) (uuid "6d2976e0-2759-4e60-b0a0-894ec6bec8e1"))
+(junction (at 342.9 238.76) (diameter 0) (color 0 0 0 0) (uuid "3ffabedc-53c8-421a-8800-df407207f730"))
+(junction (at 172.72 121.92) (diameter 0) (color 0 0 0 0) (uuid "6294b6ab-0dac-4f2c-ac7f-bb05772d629f"))
+(junction (at 205.74 86.36) (diameter 0) (color 0 0 0 0) (uuid "c10c6ef1-e88a-47fe-99a9-1a38fa1471ff"))
+(junction (at 88.9 226.06) (diameter 0) (color 0 0 0 0) (uuid "b0583b8d-26ac-4aa5-b685-6569526ed60e"))
+(junction (at 104.14 86.36) (diameter 0) (color 0 0 0 0) (uuid "cca69384-70f5-476a-9620-87d0f4db3231"))
+(junction (at 342.9 200.66) (diameter 0) (color 0 0 0 0) (uuid "fa0fa4f5-2d2b-4e64-8c01-bf7483967c1d"))
+(junction (at 149.86 50.8) (diameter 0) (color 0 0 0 0) (uuid "4f979ae8-c791-4b2e-99e8-c281c6771d83"))
+(junction (at 35.56 83.82) (diameter 0) (color 0 0 0 0) (uuid "441a44f8-9a76-4a16-8277-95d7d9526e22"))
+(junction (at 195.58 50.8) (diameter 0) (color 0 0 0 0) (uuid "2f7962b5-957e-4d0a-bd9b-1ea02db32590"))
+(junction (at 241.3 190.5) (diameter 0) (color 0 0 0 0) (uuid "76d440bd-9677-40c2-bd64-95fe964d0864"))
+(junction (at 170.18 121.92) (diameter 0) (color 0 0 0 0) (uuid "5e0e911c-d002-46e9-8c65-74a706c88d6c"))
+(junction (at 165.1 50.8) (diameter 0) (color 0 0 0 0) (uuid "31425331-e7f1-4c87-8475-f55dae1fe20d"))
+(junction (at 165.1 190.5) (diameter 0) (color 0 0 0 0) (uuid "374c1925-b055-4e8b-939e-948de9b85c20"))
+(junction (at 187.96 190.5) (diameter 0) (color 0 0 0 0) (uuid "bb243579-4a6a-403b-bf32-e19dd251d2c2"))
+(junction (at 111.76 190.5) (diameter 0) (color 0 0 0 0) (uuid "232ce3f4-e339-48b8-bb92-45923824955c"))
+(wire (pts (xy 48.26 50.8) (xy 50.8 50.8)) (stroke (width 0) (type default)) (uuid "34946f80-27bf-4bcc-a2aa-3b40a3398afc"))
+(wire (pts (xy 48.26 53.34) (xy 50.8 53.34)) (stroke (width 0) (type default)) (uuid "ae23ffa5-ba4d-4fe7-97d0-8c0d4e58efcc"))
+(wire (pts (xy 48.26 58.42) (xy 50.8 58.42)) (stroke (width 0) (type default)) (uuid "845e94e8-76ce-4979-961b-0db3116e8937"))
+(wire (pts (xy 48.26 60.96) (xy 50.8 60.96)) (stroke (width 0) (type default)) (uuid "1ef825da-e304-4de1-8fbb-37cf1199d6e4"))
+(wire (pts (xy 48.26 63.5) (xy 50.8 63.5)) (stroke (width 0) (type default)) (uuid "bed91fc8-90af-42de-b665-50bfdfa792f8"))
+(wire (pts (xy 48.26 68.58) (xy 50.8 68.58)) (stroke (width 0) (type default)) (uuid "d3e0e23e-301f-4842-ba79-ec466a0cf6bd"))
+(wire (pts (xy 33.02 81.28) (xy 33.02 83.82)) (stroke (width 0) (type default)) (uuid "9159ef7f-0b2d-4014-8653-c4c5504f3222"))
+(wire (pts (xy 35.56 81.28) (xy 35.56 83.82)) (stroke (width 0) (type default)) (uuid "5b5d9ffb-00ac-4492-8f5a-f8e9b68b7577"))
+(wire (pts (xy 38.1 81.28) (xy 38.1 83.82)) (stroke (width 0) (type default)) (uuid "3dc0aebb-340e-4ec2-bae9-71bc21a24de1"))
+(wire (pts (xy 33.02 83.82) (xy 35.56 83.82)) (stroke (width 0) (type default)) (uuid "3f474003-f191-4a11-8f81-2144021e350a"))
+(wire (pts (xy 35.56 83.82) (xy 38.1 83.82)) (stroke (width 0) (type default)) (uuid "052ec976-922d-4279-92eb-f8a279a182e2"))
+(wire (pts (xy 35.56 83.82) (xy 35.56 86.36)) (stroke (width 0) (type default)) (uuid "22ebb57a-2025-4917-8fad-2766e7f0e8ee"))
+(wire (pts (xy 99.06 50.8) (xy 96.52 50.8)) (stroke (width 0) (type default)) (uuid "34f781e0-820c-446c-919e-5ac1a0cb9f8e"))
+(wire (pts (xy 99.06 50.8) (xy 114.3 50.8)) (stroke (width 0) (type default)) (uuid "b2f721d2-0629-4f3d-bf08-d611ee4ddf3b"))
+(wire (pts (xy 104.14 58.42) (xy 104.14 60.96)) (stroke (width 0) (type default)) (uuid "b9e960da-6c06-4843-b160-99a1043467c7"))
+(wire (pts (xy 129.54 50.8) (xy 175.26 50.8)) (stroke (width 0) (type default)) (uuid "3956e0c0-16a2-47dd-809b-59ae29f0968a"))
+(wire (pts (xy 134.62 58.42) (xy 134.62 60.96)) (stroke (width 0) (type default)) (uuid "ce248de5-6746-4448-b6ae-fbd622dc920f"))
+(wire (pts (xy 149.86 58.42) (xy 149.86 60.96)) (stroke (width 0) (type default)) (uuid "827e4faf-d044-40a3-a13f-4da362db3e8f"))
+(wire (pts (xy 165.1 50.8) (xy 165.1 48.26)) (stroke (width 0) (type default)) (uuid "a34f03d2-a92a-4c30-92d4-994434f1057d"))
+(wire (pts (xy 165.1 40.64) (xy 165.1 38.1)) (stroke (width 0) (type default)) (uuid "05d210c7-9209-4776-8847-9a9208d72696"))
+(wire (pts (xy 190.5 50.8) (xy 205.74 50.8)) (stroke (width 0) (type default)) (uuid "84332a7e-0aa9-42d8-bfc2-18d0aa10a4a9"))
+(wire (pts (xy 195.58 58.42) (xy 195.58 60.96)) (stroke (width 0) (type default)) (uuid "9ba2e898-940e-41ed-bf62-9a22d5d6ca52"))
+(wire (pts (xy 213.36 50.8) (xy 215.9 50.8)) (stroke (width 0) (type default)) (uuid "b5c41a0e-eb91-498e-976d-6dd75c5886e4"))
+(wire (pts (xy 99.06 86.36) (xy 96.52 86.36)) (stroke (width 0) (type default)) (uuid "c87e8535-b67b-4926-92f7-f24b5996e08c"))
+(wire (pts (xy 99.06 86.36) (xy 114.3 86.36)) (stroke (width 0) (type default)) (uuid "67a3f7db-4c82-4bd6-83a4-79d096f82d63"))
+(wire (pts (xy 104.14 93.98) (xy 104.14 96.52)) (stroke (width 0) (type default)) (uuid "69b48098-7aa6-433d-9094-be62e0fc5506"))
+(wire (pts (xy 129.54 86.36) (xy 132.08 86.36)) (stroke (width 0) (type default)) (uuid "48517890-ed03-49cf-aecd-33ce0258e1e9"))
+(wire (pts (xy 185.42 86.36) (xy 182.88 86.36)) (stroke (width 0) (type default)) (uuid "f09648d7-2499-4d16-8e55-4d540f2e9509"))
+(wire (pts (xy 185.42 86.36) (xy 215.9 86.36)) (stroke (width 0) (type default)) (uuid "59efd4df-6208-4529-bd93-f04dd8f8433c"))
+(wire (pts (xy 190.5 93.98) (xy 190.5 96.52)) (stroke (width 0) (type default)) (uuid "293ff7af-e6b3-4954-95b9-2dd70d74f5f7"))
+(wire (pts (xy 205.74 93.98) (xy 205.74 96.52)) (stroke (width 0) (type default)) (uuid "9a0451ef-f3f4-4c07-9ff1-1da7d189a531"))
+(wire (pts (xy 231.14 86.36) (xy 236.22 86.36)) (stroke (width 0) (type default)) (uuid "324d3097-4e78-49cf-8e52-a4ce926fb284"))
+(wire (pts (xy 236.22 86.36) (xy 236.22 83.82)) (stroke (width 0) (type default)) (uuid "e7a9c29f-9382-4585-bd73-8a8c2bd28891"))
+(wire (pts (xy 330.2 48.26) (xy 330.2 45.72)) (stroke (width 0) (type default)) (uuid "f4c2b926-2bf8-48ce-bd1a-9d3171482ac0"))
+(wire (pts (xy 335.28 55.88) (xy 337.82 55.88)) (stroke (width 0) (type default)) (uuid "f72de817-782d-4803-a4e1-5631b411bf13"))
+(wire (pts (xy 330.2 63.5) (xy 330.2 66.04)) (stroke (width 0) (type default)) (uuid "fa570c85-d428-4d30-bc88-07be2eb8d83f"))
+(wire (pts (xy 121.92 124.46) (xy 121.92 121.92)) (stroke (width 0) (type default)) (uuid "382879b9-8236-4a07-836d-da15c4177f96"))
+(wire (pts (xy 114.3 129.54) (xy 111.76 129.54)) (stroke (width 0) (type default)) (uuid "6ad8933a-6aa7-4229-9b4e-c089fe47bb50"))
+(wire (pts (xy 121.92 134.62) (xy 121.92 137.16)) (stroke (width 0) (type default)) (uuid "f19a88ee-56a2-43c0-ad10-4822f04ebc34"))
+(wire (pts (xy 78.74 118.11) (xy 78.74 115.57)) (stroke (width 0) (type default)) (uuid "de4df2d0-295d-42d6-98f3-739abe06fa76"))
+(wire (pts (xy 78.74 125.73) (xy 78.74 128.27)) (stroke (width 0) (type default)) (uuid "83aa5d27-febc-449e-8636-5d765be8e118"))
+(wire (pts (xy 152.4 121.92) (xy 149.86 121.92)) (stroke (width 0) (type default)) (uuid "8c484185-0d98-4118-a390-c84ba6aff640"))
+(wire (pts (xy 167.64 121.92) (xy 172.72 121.92)) (stroke (width 0) (type default)) (uuid "18bb1428-4d0d-4522-aa99-4ee5a82c9d1e"))
+(wire (pts (xy 170.18 121.92) (xy 170.18 119.38)) (stroke (width 0) (type default)) (uuid "44d62646-77ae-453f-af19-92c453a8d9ca"))
+(wire (pts (xy 172.72 129.54) (xy 172.72 132.08)) (stroke (width 0) (type default)) (uuid "c3a531a0-b596-4e80-9923-3217abd7827e"))
+(wire (pts (xy 218.44 139.7) (xy 226.06 139.7)) (stroke (width 0) (type default)) (uuid "06a7028d-313a-465c-a544-73cad57e7952"))
+(wire (pts (xy 40.64 180.34) (xy 43.18 180.34)) (stroke (width 0) (type default)) (uuid "f155d518-624e-42fe-8be0-e56078c9594e"))
+(wire (pts (xy 30.48 190.5) (xy 30.48 193.04)) (stroke (width 0) (type default)) (uuid "e02901ea-db87-4643-8ec4-cd1fd816e81b"))
+(wire (pts (xy 40.64 203.2) (xy 43.18 203.2)) (stroke (width 0) (type default)) (uuid "4c2cdac4-93ad-42df-99e9-8dd1bbcb055a"))
+(wire (pts (xy 40.64 205.74) (xy 43.18 205.74)) (stroke (width 0) (type default)) (uuid "a283828e-fba6-41f4-bcd2-f99ce9c47039"))
+(wire (pts (xy 30.48 218.44) (xy 30.48 220.98)) (stroke (width 0) (type default)) (uuid "f32993bf-f5d8-49c3-b6df-07406fe4cce7"))
+(wire (pts (xy 40.64 233.68) (xy 43.18 233.68)) (stroke (width 0) (type default)) (uuid "08cc5c8e-73bf-4645-a5af-c7c13bff10b2"))
+(wire (pts (xy 30.48 243.84) (xy 30.48 246.38)) (stroke (width 0) (type default)) (uuid "8cc6ff19-4213-4ed1-aa86-33f61e798875"))
+(wire (pts (xy 83.82 190.5) (xy 81.28 190.5)) (stroke (width 0) (type default)) (uuid "142dbcb2-ab82-4f7a-b2c0-391b9365393b"))
+(wire (pts (xy 83.82 190.5) (xy 99.06 190.5)) (stroke (width 0) (type default)) (uuid "37c9a251-e326-4ab1-a9b7-4df79108bd7b"))
+(wire (pts (xy 88.9 190.5) (xy 88.9 187.96)) (stroke (width 0) (type default)) (uuid "02cde696-764f-43ba-a505-1aeba6f7c82c"))
+(wire (pts (xy 88.9 180.34) (xy 88.9 177.8)) (stroke (width 0) (type default)) (uuid "4547e387-aba2-4e79-b8e5-6bef9be9b0f1"))
+(wire (pts (xy 106.68 190.5) (xy 121.92 190.5)) (stroke (width 0) (type default)) (uuid "d484f299-5e3c-41c4-9847-c35bc79efce0"))
+(wire (pts (xy 111.76 198.12) (xy 111.76 200.66)) (stroke (width 0) (type default)) (uuid "dcd6ce3a-bfa9-4077-a3ea-629c58e3fd02"))
+(wire (pts (xy 121.92 190.5) (xy 124.46 190.5)) (stroke (width 0) (type default)) (uuid "8e1d12c9-2075-4827-a3a0-ae4ea2171c40"))
+(wire (pts (xy 160.02 190.5) (xy 157.48 190.5)) (stroke (width 0) (type default)) (uuid "bea00122-2337-45ee-b72a-aa3e3f37d29a"))
+(wire (pts (xy 160.02 190.5) (xy 175.26 190.5)) (stroke (width 0) (type default)) (uuid "9f08252f-40c5-489b-8372-9b30b62ff2d2"))
+(wire (pts (xy 165.1 190.5) (xy 165.1 187.96)) (stroke (width 0) (type default)) (uuid "a48205b4-836f-406a-b617-fbba1a6d150d"))
+(wire (pts (xy 165.1 180.34) (xy 165.1 177.8)) (stroke (width 0) (type default)) (uuid "1c2e3cfd-44d3-438a-ac62-21a5a5c6f7a1"))
+(wire (pts (xy 182.88 190.5) (xy 198.12 190.5)) (stroke (width 0) (type default)) (uuid "f1494e3e-dc28-4412-98ec-5812805f622b"))
+(wire (pts (xy 187.96 198.12) (xy 187.96 200.66)) (stroke (width 0) (type default)) (uuid "73b7d8f2-de36-4573-af19-57c16eac9811"))
+(wire (pts (xy 198.12 190.5) (xy 200.66 190.5)) (stroke (width 0) (type default)) (uuid "6d8065ba-2650-4acb-af60-1bea8dea169e"))
+(wire (pts (xy 236.22 190.5) (xy 233.68 190.5)) (stroke (width 0) (type default)) (uuid "f705f361-e10f-4462-9f49-f01645799105"))
+(wire (pts (xy 236.22 190.5) (xy 251.46 190.5)) (stroke (width 0) (type default)) (uuid "98487d34-cc1c-47ab-8615-4fc2648cbf98"))
+(wire (pts (xy 241.3 190.5) (xy 241.3 187.96)) (stroke (width 0) (type default)) (uuid "a032c658-0a1b-4783-9bcf-5331774ad4a3"))
+(wire (pts (xy 241.3 180.34) (xy 241.3 177.8)) (stroke (width 0) (type default)) (uuid "72672447-ef38-456d-9fdb-a8e4f1722d2e"))
+(wire (pts (xy 259.08 190.5) (xy 274.32 190.5)) (stroke (width 0) (type default)) (uuid "80be0ed0-8104-4e70-be5e-31105bfae448"))
+(wire (pts (xy 264.16 198.12) (xy 264.16 200.66)) (stroke (width 0) (type default)) (uuid "dfac2f0c-99cc-4fb6-b951-95d17eda2f55"))
+(wire (pts (xy 274.32 190.5) (xy 276.86 190.5)) (stroke (width 0) (type default)) (uuid "3c594fe6-5f82-4346-961d-7668457f8865"))
+(wire (pts (xy 83.82 226.06) (xy 81.28 226.06)) (stroke (width 0) (type default)) (uuid "422bdf32-b51b-460c-8b21-702408fc92a5"))
+(wire (pts (xy 83.82 226.06) (xy 99.06 226.06)) (stroke (width 0) (type default)) (uuid "415dab7c-b967-47aa-a5c3-34af86426c1a"))
+(wire (pts (xy 88.9 226.06) (xy 88.9 223.52)) (stroke (width 0) (type default)) (uuid "54bdbcf5-5f53-4025-abea-114077d65934"))
+(wire (pts (xy 88.9 215.9) (xy 88.9 213.36)) (stroke (width 0) (type default)) (uuid "7c9002b1-6647-41e4-9267-d986fa3561de"))
+(wire (pts (xy 106.68 226.06) (xy 121.92 226.06)) (stroke (width 0) (type default)) (uuid "e8c80ecd-fc83-4afe-b364-36be5585cbfd"))
+(wire (pts (xy 111.76 233.68) (xy 111.76 236.22)) (stroke (width 0) (type default)) (uuid "7d1e4a8f-635f-4c02-be78-7a040ef9bd90"))
+(wire (pts (xy 121.92 226.06) (xy 124.46 226.06)) (stroke (width 0) (type default)) (uuid "f2a29e2c-c96b-4246-a240-bc38dddcc673"))
+(wire (pts (xy 160.02 226.06) (xy 157.48 226.06)) (stroke (width 0) (type default)) (uuid "4da74323-da08-4a6b-8f4c-e51e8ac47486"))
+(wire (pts (xy 160.02 226.06) (xy 175.26 226.06)) (stroke (width 0) (type default)) (uuid "a0d7adba-1cfd-4683-aa7b-fc8277e783ee"))
+(wire (pts (xy 165.1 226.06) (xy 165.1 223.52)) (stroke (width 0) (type default)) (uuid "96bfaff3-b59a-4372-b27a-b2e8787f193b"))
+(wire (pts (xy 165.1 215.9) (xy 165.1 213.36)) (stroke (width 0) (type default)) (uuid "5631dfdb-e945-4acb-8f0d-cba6f73dd430"))
+(wire (pts (xy 182.88 226.06) (xy 198.12 226.06)) (stroke (width 0) (type default)) (uuid "63197000-4b90-4370-81c9-02b6a1fcd343"))
+(wire (pts (xy 187.96 233.68) (xy 187.96 236.22)) (stroke (width 0) (type default)) (uuid "95fff205-b73f-4814-bb84-bc23d6c10d38"))
+(wire (pts (xy 198.12 226.06) (xy 200.66 226.06)) (stroke (width 0) (type default)) (uuid "39b3609d-277f-4025-af79-806c76ef46a8"))
+(wire (pts (xy 236.22 226.06) (xy 233.68 226.06)) (stroke (width 0) (type default)) (uuid "bec0662c-906f-4925-bc55-40d30de98578"))
+(wire (pts (xy 236.22 226.06) (xy 251.46 226.06)) (stroke (width 0) (type default)) (uuid "9fd27acd-fe3c-43f5-a16a-d593b737bb9c"))
+(wire (pts (xy 241.3 226.06) (xy 241.3 223.52)) (stroke (width 0) (type default)) (uuid "2668a5eb-6598-4f7f-914c-15ba637384b6"))
+(wire (pts (xy 241.3 215.9) (xy 241.3 213.36)) (stroke (width 0) (type default)) (uuid "588063ce-b83e-4c46-845d-7b123a0ab80d"))
+(wire (pts (xy 259.08 226.06) (xy 274.32 226.06)) (stroke (width 0) (type default)) (uuid "7b2c063d-1333-45d5-8b22-c0e2eda9510d"))
+(wire (pts (xy 264.16 233.68) (xy 264.16 236.22)) (stroke (width 0) (type default)) (uuid "a3c16ed4-4fe1-4fd1-9120-53b5b0855459"))
+(wire (pts (xy 274.32 226.06) (xy 276.86 226.06)) (stroke (width 0) (type default)) (uuid "1c323474-1a05-4aff-91b5-02588e3ffacb"))
+(wire (pts (xy 327.66 177.8) (xy 325.12 177.8)) (stroke (width 0) (type default)) (uuid "6863bfa6-32dc-4869-94ff-258549617812"))
+(wire (pts (xy 353.06 177.8) (xy 355.6 177.8)) (stroke (width 0) (type default)) (uuid "da88c035-3ee6-4f02-ab47-ba90b6cef7b5"))
+(wire (pts (xy 327.66 180.34) (xy 325.12 180.34)) (stroke (width 0) (type default)) (uuid "a35903b5-da12-4d70-84d4-838f8881d411"))
+(wire (pts (xy 353.06 180.34) (xy 355.6 180.34)) (stroke (width 0) (type default)) (uuid "29bd1757-c539-4d42-9fa4-ba1ccf6ea6eb"))
+(wire (pts (xy 327.66 223.52) (xy 325.12 223.52)) (stroke (width 0) (type default)) (uuid "246c012d-b185-4321-bd51-03f0653d2d7e"))
+(wire (pts (xy 353.06 223.52) (xy 355.6 223.52)) (stroke (width 0) (type default)) (uuid "af0eaf8b-8d40-420f-8e3d-ffe88b2136d9"))
+(wire (pts (xy 340.36 198.12) (xy 340.36 200.66)) (stroke (width 0) (type default)) (uuid "d581935b-6c1d-4404-925f-f96f71b4ac4a"))
+(wire (pts (xy 342.9 198.12) (xy 342.9 200.66)) (stroke (width 0) (type default)) (uuid "eb57cbcb-e8ff-4e60-8d36-f492c75f341d"))
+(wire (pts (xy 340.36 200.66) (xy 342.9 200.66)) (stroke (width 0) (type default)) (uuid "0251c5d4-62bc-4ffc-9b94-5e98249ad45f"))
+(wire (pts (xy 342.9 200.66) (xy 342.9 203.2)) (stroke (width 0) (type default)) (uuid "d8e4da88-feee-46ad-92a5-c6bddbc0d7ed"))
+(wire (pts (xy 327.66 215.9) (xy 325.12 215.9)) (stroke (width 0) (type default)) (uuid "e38ae3fb-870d-48fa-b6ad-918abb7a6fde"))
+(wire (pts (xy 353.06 215.9) (xy 355.6 215.9)) (stroke (width 0) (type default)) (uuid "bedb0dad-4183-497a-8215-9afb9e239f29"))
+(wire (pts (xy 340.36 236.22) (xy 340.36 238.76)) (stroke (width 0) (type default)) (uuid "fad56d70-919a-45e3-8ef7-905ae7995519"))
+(wire (pts (xy 342.9 236.22) (xy 342.9 238.76)) (stroke (width 0) (type default)) (uuid "58dd4448-19ff-43c5-9e40-8f77c1f0469a"))
+(wire (pts (xy 340.36 238.76) (xy 342.9 238.76)) (stroke (width 0) (type default)) (uuid "2f836d09-1531-47d6-9c0a-3c5eb2313fa9"))
+(wire (pts (xy 342.9 238.76) (xy 342.9 241.3)) (stroke (width 0) (type default)) (uuid "1af30d9f-ce7f-488a-8a4d-3f7f079c377c"))
+(label "MIC_IN" (at 50.8 50.8 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "2478c228-b078-4d53-89b5-b4fb037baa1f"))
+(label "MIC_GND" (at 50.8 53.34 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "8448f431-0f80-4e0a-81c0-b5c99915c32f"))
+(label "PTT_IN" (at 50.8 58.42 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "de0cca7c-74a3-484e-9df0-edf584fd7282"))
+(label "UP_IN" (at 50.8 60.96 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "b773de11-b753-49c8-b581-fea8ec7eddb6"))
+(label "DOWN_IN" (at 50.8 63.5 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "3eec4342-4007-42bb-ac99-31c0acc73499"))
+(label "MIC_8V" (at 50.8 68.58 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "9153fcb5-4c29-4feb-b24f-31ae08dae08c"))
+(label "MIC_IN" (at 96.52 50.8 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "ab530bed-e08a-4952-ae5d-bb2575a0d4d7"))
+(label "MIC_F" (at 130.81 50.8 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "dc0ef859-a182-4009-9dfc-990832fa7161"))
+(label "MIC_L" (at 191.77 50.8 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "e0f2d861-65ab-41ab-a4d3-ac68966f8fcb"))
+(global_label "MIC1P" (shape bidirectional) (at 215.9 50.8 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "e164828b-96af-41c4-9d8f-dd57f911d15d") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "MIC_GND" (at 96.52 86.36 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "eed2c854-2b98-4cc6-8e98-ddec6f7c2779"))
+(global_label "MIC1N" (shape bidirectional) (at 132.08 86.36 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "09241c3e-00d1-4b03-b617-f112d4a27c7b") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "MIC_8V" (at 182.88 86.36 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "0999436c-b5a7-4755-b4f0-195121b64f1c"))
+(label "MIC_L" (at 337.82 55.88 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "05758894-205e-447e-86df-2a173f9a190f"))
+(global_label "MICBIAS_ON_N" (shape bidirectional) (at 111.76 129.54 180) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify right)) (uuid "631151d5-5219-48eb-b05d-50e6669b761c") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "BIAS_SW" (at 121.92 137.16 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "eac2dd66-7903-4c9c-9bff-077c442969be"))
+(global_label "MICBIAS_ON_N" (shape bidirectional) (at 78.74 128.27 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "01d3ba03-4fdc-46de-80e6-0287d63823f0") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "BIAS_SW" (at 149.86 121.92 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "23d7a7b0-de5c-4697-bb00-dfa6b3067ffe"))
+(label "PTT_IN" (at 43.18 180.34 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "0a0d6ef8-b81f-4f60-9cc3-2372b6f3298c"))
+(label "DOT_IN" (at 43.18 203.2 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "8fbe4044-4fa8-4bd9-b532-1b481eb23f96"))
+(label "DASH_IN" (at 43.18 205.74 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "18b0ae38-42ad-4b94-b068-121132e0803f"))
+(label "KEY_IN" (at 43.18 233.68 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "0ab9412a-ac21-4b71-b2d4-55c21d741812"))
+(label "KEY_IN" (at 81.28 190.5 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "55fe1dbc-0d88-495a-a241-b22df98e0ddf"))
+(global_label "KEY_G27" (shape bidirectional) (at 124.46 190.5 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "b36a2306-a401-4fc2-85d7-d46b40624f89") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "PTT_IN" (at 157.48 190.5 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "a85ad800-b46f-4984-9f91-73912e9b8591"))
+(global_label "PTT_G28" (shape bidirectional) (at 200.66 190.5 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "29466821-1669-4972-930e-b5c400b928dd") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "UP_IN" (at 233.68 190.5 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "30e7a761-0b4d-44b2-9911-e39f06ae5b5c"))
+(global_label "MIC_UP_G29" (shape bidirectional) (at 276.86 190.5 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "3c9cd401-0204-4a85-9f62-11b9fa220e79") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "DOWN_IN" (at 81.28 226.06 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "60a2e4b5-2c61-4d1f-8a86-ef8ed67aaf76"))
+(global_label "MIC_DOWN_G30" (shape bidirectional) (at 124.46 226.06 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "819e628f-90f5-48e0-b31a-6c3d03d86a9e") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "DASH_IN" (at 157.48 226.06 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "64affb70-80ed-4d94-9d98-a6c6044d1a58"))
+(global_label "DASH_G31" (shape bidirectional) (at 200.66 226.06 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "6c8f5c91-ab45-41db-b193-93ed534fa248") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "DOT_IN" (at 233.68 226.06 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "1e1130f8-9b35-4366-a1bd-8d6e2cdbbe47"))
+(global_label "DOT_G32" (shape bidirectional) (at 276.86 226.06 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "0b3a981b-0a85-4870-b388-8ee29aa8ca62") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(label "DOWN_IN" (at 325.12 177.8 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "0128fa3b-dfaf-4817-aa18-903cb6370e19"))
+(label "DOWN_IN" (at 355.6 177.8 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "cfb2c02e-a596-4972-a9fa-41543747831d"))
+(label "DASH_IN" (at 325.12 180.34 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "9a3f8475-6298-4220-9b33-c5b68cb63c31"))
+(label "DASH_IN" (at 355.6 180.34 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "defcdcc3-0172-4656-a73e-d23a0dcb8433"))
+(label "UP_IN" (at 325.12 223.52 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "952a0067-aa34-4784-9a6b-3671cc233237"))
+(label "UP_IN" (at 355.6 223.52 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "c612e078-7a75-4e91-b665-89843170ad8e"))
+(label "PTT_IN" (at 325.12 215.9 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "846a28bd-f515-4262-912d-7d64bdafaf68"))
+(label "PTT_IN" (at 355.6 215.9 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "fb5f1e96-b5d4-4d3d-8d3f-f6aff426f0f3"))
+(text "MICROPHONE AND KEYING INPUTS: loss of power or an open lead always means receive" (exclude_from_sim no) (at 14 13.2 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "cd75852a-789c-4f5e-a6d9-4fe7b0f4e292"))
+(rectangle (start 12 17) (end 405 157) (stroke (width 0.2) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "ac30b044-ad97-449b-9c69-96ab6b7aa065"))
+(text "Microphone: Kenwood lead order. Electret or dynamic; line level by fitting R603/R604" (exclude_from_sim no) (at 13.5 18.5 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "edf9c02a-d96b-4ab3-a5de-1c5751495104"))
+(symbol (lib_id "ARCI-P4:MIC_KENWOOD") (at 35.56 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9f50ead9-27a7-4807-8fd8-b4ed4d90c045")(property "Reference" "J4" (at 46.32 46.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "MIC_KENWOOD" (at 46.32 80.54 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_JST:JST_PHD_B10B-PHDSS_2x05_P2.00mm_Vertical" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C471519" (at 0 0 0) (effects (hide yes)))(property "MPN" "B10B-PHDSS" (at 0 0 0) (effects (hide yes)))(pin "3" (uuid "65cd0b0c-3e8e-4121-a267-dc133807c570"))(pin "4" (uuid "8da3b383-5478-4d7b-ad18-ddfe03dd135b"))(pin "5" (uuid "42d5d4c3-00e2-4e03-955f-9c05281ff548"))(pin "8" (uuid "d2685e35-b508-4754-ba9d-a4547cf256a5"))(pin "1" (uuid "f0c41865-30d2-4001-b0c4-c4099e0254dd"))(pin "7" (uuid "7995a4a6-376e-41d9-b8f5-9e23c14a2781"))(pin "2" (uuid "6e9e5553-36c3-4d14-a5f5-5006b88d90ac"))(pin "6" (uuid "1e7d5d02-034f-44c5-bb81-71922564ba94"))(pin "9" (uuid "19c53614-d792-4f4f-a100-d48a67cd0508"))(pin "10" (uuid "1432f4d3-1f7e-4614-9325-70f1600a8986"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "J4") (unit 1)))))
+(no_connect (at 48.26 71.12) (uuid "a0309da6-ca70-430a-83f6-c0d95336a0bb"))
+(symbol (lib_id "power:GND") (at 35.56 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a69404a8-e03b-4b8b-950b-44633ad6f1af")(property "Reference" "#PWR701" (at 35.56 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 35.56 90.17 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "ef704910-2cf2-404d-aded-6feecad66d32"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR701") (unit 1)))))
+(symbol (lib_id "Device:D_TVS") (at 104.14 54.61 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9cf8a1a6-1d5e-4c89-a796-73862957d21a")(property "Reference" "D601" (at 106.74 53.51 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "SD12C" (at 106.74 55.91 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-323" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C502534" (at 0 0 0) (effects (hide yes)))(property "MPN" "SD12C" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "c6e5518d-9018-47aa-8988-9b323d4f6b96"))(pin "2" (uuid "8afd1f94-6952-4621-8b8e-1a2cdf46f419"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "D601") (unit 1)))))
+(symbol (lib_id "power:GND") (at 104.14 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "97a0ef7f-f00e-4d78-b4f7-29b18a13c594")(property "Reference" "#PWR702" (at 104.14 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 104.14 64.77 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "34a53856-4658-4a29-a914-9d3b6a822ac9"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR702") (unit 1)))))
+(symbol (lib_id "Device:FerriteBead") (at 118.11 50.8 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8b2d5bf7-8ff4-46fe-af73-1b44b14c108a")(property "Reference" "FB601" (at 118.11 46.6 90) (effects (font (size 1.27 1.27))))(property "Value" "600R" (at 118.11 48.5 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Inductor_SMD:L_0603_1608Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1002" (at 0 0 0) (effects (hide yes)))(property "MPN" "GZ1608D601TF" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "c36cd3fe-e8f5-4dbd-9e06-13cb422cbfdf"))(pin "2" (uuid "4f9d6cb6-71e0-4604-8927-b3daac0cac17"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "FB601") (unit 1)))))
+(symbol (lib_id "Device:R") (at 125.73 50.8 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0f92e40b-4124-4ef2-94f5-1b1eb9107bc9")(property "Reference" "R603" (at 125.73 46.6 90) (effects (font (size 1.27 1.27))))(property "Value" "0R" (at 125.73 48.5 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C17168" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF0000TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "fecee86c-384e-4538-9c58-be3490bdbe58"))(pin "2" (uuid "e91b7a8f-5e99-4dc3-93a0-e4033c4b110a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R603") (unit 1)))))
+(symbol (lib_id "Device:C") (at 134.62 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "339b957d-996a-4470-b037-30d67b17d3f9")(property "Reference" "C601" (at 136.82 53.51 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "470p" (at 136.82 55.91 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1537" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B471K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "9a2d34af-1f80-4fd8-a8c2-215f2b775c7d"))(pin "2" (uuid "b4ef895e-930f-4d06-a791-a5d3933c3890"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C601") (unit 1)))))
+(symbol (lib_id "power:GND") (at 134.62 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dc6de964-918b-490e-9515-50e62e1392b4")(property "Reference" "#PWR703" (at 134.62 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 134.62 64.77 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "0be9bd79-33fb-44fe-b761-6edc0c5c532b"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR703") (unit 1)))))
+(symbol (lib_id "Device:R") (at 149.86 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "c81b539b-6fa6-47b5-a8d1-00b23c023069")(property "Reference" "R604" (at 152.06 53.51 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1k DNP" (at 152.06 55.91 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "0f13bd89-a510-4acd-a96c-baaea734e58e"))(pin "2" (uuid "1f614fd6-fe6e-4e1b-86be-e4d9638bd50e"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R604") (unit 1)))))
+(symbol (lib_id "power:GND") (at 149.86 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cc665800-4102-41ce-a1a4-adc66a9c5a5a")(property "Reference" "#PWR704" (at 149.86 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 149.86 64.77 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "bf59dce5-93a1-4112-8d8e-6a490ea82640"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR704") (unit 1)))))
+(symbol (lib_id "Device:R") (at 165.1 44.45 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "39c52fcf-99bb-4aef-bb86-f0632cfa4247")(property "Reference" "R602" (at 167.3 43.35 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "2.2k" (at 167.3 45.75 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25879" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF2201TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "93f86622-ffcc-46c4-b1f5-724fad3fe68d"))(pin "2" (uuid "c161c5b9-3813-418d-8a9f-da00b24bac5a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R602") (unit 1)))))
+(symbol (lib_id "ARCI-P4:VMIC_BIAS") (at 165.1 38.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7d360cd7-aec2-4f22-9c97-299c64bfc374")(property "Reference" "#PWR705" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "VMIC_BIAS" (at 165.1 33.9 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "637d3089-01d3-45d7-ad8e-6056abe66907"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR705") (unit 1)))))
+(symbol (lib_id "Device:C") (at 179.07 50.8 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c2d0c0cc-3a9b-4974-922d-7e19bef86848")(property "Reference" "C603" (at 179.07 46.6 90) (effects (font (size 1.27 1.27))))(property "Value" "1u 50V" (at 179.07 48.5 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15849" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL10A105KB8NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "72a52751-b335-4021-8b3b-b27ee9ab4961"))(pin "2" (uuid "5230a71a-3385-48df-b39f-6c1a5ee6be6e"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C603") (unit 1)))))
+(symbol (lib_id "Device:R") (at 186.69 50.8 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7fe7a766-5c14-4227-aeeb-9ef6e8ec61f9")(property "Reference" "R605" (at 186.69 46.6 90) (effects (font (size 1.27 1.27))))(property "Value" "220R" (at 186.69 48.5 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25091" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF2200TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "a4693660-4634-4e83-826c-e99ee4a0b02f"))(pin "2" (uuid "6b0dccc7-8bb5-497d-a4ef-16fc20ccc45f"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R605") (unit 1)))))
+(symbol (lib_id "Device:C") (at 195.58 54.61 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c78445ff-3468-4f8f-8209-448032100bfb")(property "Reference" "C604" (at 197.78 53.51 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1n" (at 197.78 55.91 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1523" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B102K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "961284c2-1d03-42fd-bc06-0b4806fa8cba"))(pin "2" (uuid "73fd389b-1ebd-4ddd-b150-51324f0eec0a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C604") (unit 1)))))
+(symbol (lib_id "power:GND") (at 195.58 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a1ba815d-1b87-4a22-a7c7-89fe74b82ac0")(property "Reference" "#PWR706" (at 195.58 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 195.58 64.77 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "77b0a0f7-519f-4324-b1ff-2a7ab64766b8"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR706") (unit 1)))))
+(symbol (lib_id "Device:R") (at 209.55 50.8 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "39b1bc26-ece2-409a-8865-ad2cdd9f8b2f")(property "Reference" "R606" (at 209.55 46.6 90) (effects (font (size 1.27 1.27))))(property "Value" "220R" (at 209.55 48.5 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25091" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF2200TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "32ee9129-c23e-4145-9770-29df76d8e1bb"))(pin "2" (uuid "27973f55-8438-4840-9487-dfa210acffaf"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R606") (unit 1)))))
+(symbol (lib_id "Device:R") (at 104.14 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f8e2db9f-2cdd-432d-ba69-afc1bd3d6dd8")(property "Reference" "R607" (at 106.34 89.07 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10R" (at 106.34 91.47 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25077" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF100JTCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "9899fecf-e104-484a-8af5-64d6bd7beb64"))(pin "2" (uuid "08c1732a-1e2a-439f-87d9-79ff0f673571"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R607") (unit 1)))))
+(symbol (lib_id "power:GND") (at 104.14 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "95526ef9-8ab7-4a4f-bfa9-09d20574e5fc")(property "Reference" "#PWR707" (at 104.14 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 104.14 100.33 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "9958ecee-0a14-4ed4-8560-deb4e070a0f4"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR707") (unit 1)))))
+(symbol (lib_id "Device:C") (at 118.11 86.36 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1c5eee78-6d3f-4782-a833-9b899fc21ee9")(property "Reference" "C605" (at 118.11 82.16 90) (effects (font (size 1.27 1.27))))(property "Value" "1u 50V" (at 118.11 84.06 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15849" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL10A105KB8NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "66364d7e-25be-46a5-adce-c114f29e5f92"))(pin "2" (uuid "52c2b321-7173-4220-8e11-410f9d718aea"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C605") (unit 1)))))
+(symbol (lib_id "Device:R") (at 125.73 86.36 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e630f588-6ff2-433f-9207-89a9f53c7dc4")(property "Reference" "R608" (at 125.73 82.16 90) (effects (font (size 1.27 1.27))))(property "Value" "220R" (at 125.73 84.06 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25091" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF2200TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "b0941bad-f7c2-4e58-9941-1e0882eaaa7f"))(pin "2" (uuid "ff4469fc-ccc7-4b64-8231-778fe4207bb7"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R608") (unit 1)))))
+(symbol (lib_id "Device:D_TVS") (at 190.5 90.17 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ad10aacc-f5b9-4a7b-b565-94c274900820")(property "Reference" "D603" (at 193.1 89.07 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "SD12C" (at 193.1 91.47 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-323" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C502534" (at 0 0 0) (effects (hide yes)))(property "MPN" "SD12C" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "274fe411-941b-4eb6-945c-d013fa21a4e7"))(pin "2" (uuid "63fb9a70-7387-4ebd-8da3-a994b808b075"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "D603") (unit 1)))))
+(symbol (lib_id "power:GND") (at 190.5 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "64510767-8550-4dfa-bd55-209bc4dfdc8b")(property "Reference" "#PWR708" (at 190.5 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 190.5 100.33 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "1898fbea-2c25-4e2c-ac7f-c4b2ec62e196"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR708") (unit 1)))))
+(symbol (lib_id "Device:C") (at 205.74 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85b2ff90-e872-459b-926f-9b32c3f10318")(property "Reference" "C606" (at 207.94 89.07 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1u 50V" (at 207.94 91.47 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15849" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL10A105KB8NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "e2d3a562-42c4-40cb-a200-98e4df0f9a42"))(pin "2" (uuid "ed7fbcb2-56d1-4fa4-aec6-990d9e644e84"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C606") (unit 1)))))
+(symbol (lib_id "power:GND") (at 205.74 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dff49d5c-3c67-44db-addd-6fc0b87d4676")(property "Reference" "#PWR709" (at 205.74 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 205.74 100.33 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "7a7024a4-b57f-43cb-9b0f-1243db1f29e6"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR709") (unit 1)))))
+(symbol (lib_id "Device:FerriteBead") (at 219.71 86.36 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d339670-6b16-4fa0-944a-35cce72732cf")(property "Reference" "FB602" (at 219.71 82.16 90) (effects (font (size 1.27 1.27))))(property "Value" "600R" (at 219.71 84.06 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Inductor_SMD:L_0603_1608Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1002" (at 0 0 0) (effects (hide yes)))(property "MPN" "GZ1608D601TF" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "1a60af5e-0726-4376-bdb8-33cba74bdfc9"))(pin "2" (uuid "4ebc9012-67d0-4bb5-ad7a-d68b54a38ed2"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "FB602") (unit 1)))))
+(symbol (lib_id "Device:R") (at 227.33 86.36 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3ec3ea26-a044-40d1-aa93-6912294d227b")(property "Reference" "R609" (at 227.33 82.16 90) (effects (font (size 1.27 1.27))))(property "Value" "10R" (at 227.33 84.06 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25077" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF100JTCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "ab1b8d2d-1381-4598-9cd1-560d4dce5639"))(pin "2" (uuid "fc913d0a-a17f-4f1f-916a-eb42cb1f6ee6"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R609") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+8V_MIC") (at 236.22 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f9e86eb5-20e5-486e-aed8-a5bbc6aa1a0b")(property "Reference" "#PWR710" (at 236.22 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+8V_MIC" (at 236.22 79.62 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "4cfacb90-e1e7-45da-98d6-f4a9f34dd5c3"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR710") (unit 1)))))
+(symbol (lib_id "Diode:BAT54S") (at 330.2 55.88 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2e41abf3-6669-45e9-b1ea-73a1979b7b58")(property "Reference" "D602" (at 342.2 59.88 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "BAT54S" (at 342.2 62.28 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C47546" (at 0 0 0) (effects (hide yes)))(property "MPN" "BAT54S,215" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "8bbf7068-83a9-432c-b71c-ab984782fa1f"))(pin "2" (uuid "7f6d8a35-a1fa-406d-87f5-c571b764a53e"))(pin "3" (uuid "356411bc-81ec-4c93-b4e0-5d5a534bc79b"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "D602") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3A") (at 330.2 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5fb008b9-036d-443b-a1ea-91596e84033e")(property "Reference" "#PWR711" (at 330.2 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3A" (at 330.2 41.52 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "2b67e1d4-c366-48c1-a626-6ad80d4fded3"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR711") (unit 1)))))
+(symbol (lib_id "power:GND") (at 330.2 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "457f1a71-badb-4020-9e4e-b1297c39608b")(property "Reference" "#PWR712" (at 330.2 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 330.2 69.85 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "e3899020-2f1a-4a9e-bade-e3b3c7175081"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR712") (unit 1)))))
+(symbol (lib_id "Transistor_FET:AO3401A") (at 119.38 129.54 0) (mirror x) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "31ad5e8a-dd92-4054-9f56-9aac21414da3")(property "Reference" "Q601" (at 124.58 128.34 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AO3401A" (at 124.58 130.74 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15127" (at 0 0 0) (effects (hide yes)))(property "MPN" "AO3401A" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f96b6ddf-dd87-4ea9-b280-078eac71992a"))(pin "2" (uuid "eeab217a-d71a-4317-beca-7cc63a45c864"))(pin "3" (uuid "37eae2c5-1306-4f90-ba41-50b11f744db4"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "Q601") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3A") (at 121.92 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b428b106-d46d-408b-be8e-76d9df2f0a72")(property "Reference" "#PWR713" (at 121.92 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3A" (at 121.92 117.72 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "52257dd3-1d2e-4e7e-82b1-8cc749a47dc0"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR713") (unit 1)))))
+(symbol (lib_id "Device:R") (at 78.74 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c83fe092-55e1-4c2e-b38f-c6421271bce5")(property "Reference" "R610" (at 80.94 120.82 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "100k" (at 80.94 123.22 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25741" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1003TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "154be946-c94b-413c-a148-f4d57dbb1214"))(pin "2" (uuid "1b1dd146-2ed4-45ae-a507-20e4127c89cc"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R610") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3A") (at 78.74 115.57 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b9233150-fc47-4fb8-956a-db619426edbe")(property "Reference" "#PWR714" (at 78.74 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3A" (at 78.74 111.37 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "3ed46748-183c-4282-ad89-e8121471eda2"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR714") (unit 1)))))
+(symbol (lib_id "Device:D_Schottky") (at 156.21 121.92 180) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "78acf159-0902-40ae-8935-1a0ed6d6f72b")(property "Reference" "D604" (at 156.21 117.72 0) (effects (font (size 1.27 1.27))))(property "Value" "B5819W" (at 156.21 119.62 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Diode_SMD:D_SOD-123" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C8598" (at 0 0 0) (effects (hide yes)))(property "MPN" "B5819W SL" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "e872b377-bc94-43a9-b371-ed81da451261"))(pin "2" (uuid "bc9648d4-5308-443c-9b4c-c131ffe2c15c"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "D604") (unit 1)))))
+(symbol (lib_id "Device:R") (at 163.83 121.92 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a0348760-1e9a-41dc-a1ff-e2961743b060")(property "Reference" "R611" (at 163.83 117.72 90) (effects (font (size 1.27 1.27))))(property "Value" "470R" (at 163.83 119.62 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25117" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4700TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f4147544-ed46-4ae8-b005-dbcc3c8a6832"))(pin "2" (uuid "84087894-270f-490f-9738-111110f7f237"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R611") (unit 1)))))
+(symbol (lib_id "ARCI-P4:VMIC_BIAS") (at 170.18 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9ac7700d-a8b7-4638-982b-19ec5ca205f1")(property "Reference" "#PWR715" (at 170.18 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "VMIC_BIAS" (at 170.18 115.18 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f777b94f-0fde-4086-ad11-2c6bf7473245"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR715") (unit 1)))))
+(symbol (lib_id "Device:C") (at 172.72 125.73 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8a33a8c9-f427-4d0c-9351-a6fa9bbd465d")(property "Reference" "C607" (at 174.92 124.63 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10u" (at 174.92 127.03 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C19702" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL10A106KP8NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "cb126e30-aa43-49af-8901-eb0bd12f0081"))(pin "2" (uuid "09003403-b340-4ab2-8610-91003b844ae6"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C607") (unit 1)))))
+(symbol (lib_id "power:GND") (at 172.72 132.08 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a4232fd6-4eea-47d2-a08e-6e4be795d328")(property "Reference" "#PWR716" (at 172.72 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 172.72 135.89 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "c3391f3e-fb93-48fa-84e6-1d7f4ac3ece2"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR716") (unit 1)))))
+(text "Bias: 3.0 V through 2.2k, only when firmware pulls MICBIAS_ON_N low. A dynamic microphone\nneeds bias off. D604 stops an external bias from feeding the 3.3 V supply.\nLine level: fit R603 = 10k and R604 = 1k. MIC_GND joins GND only through R607." (exclude_from_sim no) (at 215 112 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "c42abd54-af2a-4133-8fe5-c98e4a57a187"))
+(symbol (lib_id "power:PWR_FLAG") (at 218.44 139.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0a5a4278-81d1-428e-ac86-de725c5471f4")(property "Reference" "#FLG717" (at 0 0 0) (effects (hide yes)))(property "Value" "PWR_FLAG" (at 218.44 134.7 0) (effects (font (size 0.8 0.8))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "4559fcbb-c500-4525-ab81-3d75e8a59f27"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#FLG717") (unit 1)))))
+(symbol (lib_id "ARCI-P4:VMIC_BIAS") (at 226.06 139.7 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7122153f-87d2-4e3e-be2e-782403a65d2d")(property "Reference" "#PWR718" (at 226.06 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "VMIC_BIAS" (at 226.06 135.5 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "947d89d0-ec7c-4d65-96e8-35d1cf01abbf"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR718") (unit 1)))))
+(rectangle (start 12 162) (end 405 250) (stroke (width 0.2) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "4b790d6e-78f9-41b2-93a2-862ce4a0f94d"))
+(text "Keying inputs: closed to GND = active. 4.7k pull-up, 1k + 10 nF filter (10 us), ESD at the plugs. J4 pin 5 and J5 are in parallel" (exclude_from_sim no) (at 13.5 163.5 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "1dcfdf86-3124-4699-bcda-911af4c88902"))
+(symbol (lib_id "ARCI-P4:PTT") (at 30.48 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b327ed4a-1ff2-42e9-aa54-4313c5ae1c86")(property "Reference" "J5" (at 38.7 176.2 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PTT" (at 38.7 189.76 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C131337" (at 0 0 0) (effects (hide yes)))(property "MPN" "B2B-PH-K-S" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "7afd0b39-2166-434b-b37c-1626790e1d68"))(pin "2" (uuid "9c3ec848-fb40-4f85-8cf7-8ee8816a38dc"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "J5") (unit 1)))))
+(symbol (lib_id "power:GND") (at 30.48 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "90bdf747-085b-4ed0-81c9-994b0701a490")(property "Reference" "#PWR719" (at 30.48 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 30.48 196.85 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "4b319473-ecd0-48f0-9602-5af12e5e3a0b"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR719") (unit 1)))))
+(symbol (lib_id "ARCI-P4:PADDLE") (at 30.48 208.28 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b639bef4-e53d-4137-b69e-1609da58ae17")(property "Reference" "J6" (at 38.7 199.06 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PADDLE" (at 38.7 217.7 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C131339" (at 0 0 0) (effects (hide yes)))(property "MPN" "B3B-PH-K-S" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "44ae9da1-2666-46db-b65a-c3ed054ffb61"))(pin "3" (uuid "a8257fd4-8fba-4927-9acf-e38116f5d61d"))(pin "2" (uuid "9ef30f23-108a-4007-8f3c-3588b9ff596d"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "J6") (unit 1)))))
+(symbol (lib_id "power:GND") (at 30.48 220.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "74e147f8-d65f-46f3-9df5-f8dabe3637e3")(property "Reference" "#PWR720" (at 30.48 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 30.48 224.79 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "324aa81e-3f10-4a27-81a1-160183f86bb5"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR720") (unit 1)))))
+(symbol (lib_id "ARCI-P4:KEY") (at 30.48 236.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d297a456-f3c7-4878-802b-07245c541592")(property "Reference" "J7" (at 38.7 229.54 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "KEY" (at 38.7 243.1 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C131337" (at 0 0 0) (effects (hide yes)))(property "MPN" "B2B-PH-K-S" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "3fd25d16-e164-4ca4-81a3-74d5578d56db"))(pin "2" (uuid "c49876ab-ec75-4a05-bb3b-339d1bd3d372"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "J7") (unit 1)))))
+(symbol (lib_id "power:GND") (at 30.48 246.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b0ba4b99-6ee6-4fde-ae9a-ca779def1726")(property "Reference" "#PWR721" (at 30.48 246.38 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 30.48 250.19 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "3d74f154-5a9b-47c1-90c9-264cea560606"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR721") (unit 1)))))
+(symbol (lib_id "Device:R") (at 88.9 184.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "65172d99-500c-452f-bc49-de1dd38f9d3b")(property "Reference" "R620" (at 91.1 183.05 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 91.1 185.45 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25900" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4701TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "417feb64-93e7-40a2-b8ff-f596afaceffe"))(pin "2" (uuid "36c0e744-b20e-4d80-985c-53e32ff07e82"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R620") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3") (at 88.9 177.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1b855abb-b403-422b-b552-344b12c8273f")(property "Reference" "#PWR722" (at 88.9 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 88.9 173.6 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "3af1fde7-e543-4a7a-8da5-7233c4011fcd"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR722") (unit 1)))))
+(symbol (lib_id "Device:R") (at 102.87 190.5 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "632e810b-0567-4b63-92ad-c58c2de34ea8")(property "Reference" "R630" (at 102.87 186.3 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 102.87 188.2 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f08a7807-2d54-47df-8879-e1fade88bd42"))(pin "2" (uuid "1adab1df-9f39-4a5e-aa5c-fc19547017c1"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R630") (unit 1)))))
+(symbol (lib_id "Device:C") (at 111.76 194.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2011da26-e8b4-4ead-8a5c-8836cf14e38f")(property "Reference" "C620" (at 113.96 193.21 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10n" (at 113.96 195.61 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15195" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL05B103KB5NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "dddf9bc5-0fbc-4145-9323-6eb404c0bf51"))(pin "2" (uuid "a46f59bc-bfd0-45b0-a645-6c1bc00b0329"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C620") (unit 1)))))
+(symbol (lib_id "power:GND") (at 111.76 200.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d0c9b2a-fc35-4dbb-ab00-905383e95337")(property "Reference" "#PWR723" (at 111.76 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 111.76 204.47 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "41bcd361-5aca-4536-b956-6d4d043a32ad"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR723") (unit 1)))))
+(symbol (lib_id "Device:R") (at 165.1 184.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0e19982c-ee2d-4c91-be8d-c7598a02b1fc")(property "Reference" "R621" (at 167.3 183.05 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 167.3 185.45 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25900" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4701TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "6bbf3da3-cd02-41b6-9b7d-678162ba595f"))(pin "2" (uuid "06322d7b-5ccc-4828-9f3c-9d23b0048bd4"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R621") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3") (at 165.1 177.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ef3d96fd-b2d2-43d6-ba07-8e6d17a12f7a")(property "Reference" "#PWR724" (at 165.1 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 165.1 173.6 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "04617b2c-64fd-48c5-a104-788cc3ced9c7"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR724") (unit 1)))))
+(symbol (lib_id "Device:R") (at 179.07 190.5 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2360725d-3e26-4782-a469-8b3250591969")(property "Reference" "R631" (at 179.07 186.3 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 179.07 188.2 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "13651376-a5de-47a7-83a9-d59f3385fa75"))(pin "2" (uuid "0f168155-7232-4223-96fd-57f65e4761a5"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R631") (unit 1)))))
+(symbol (lib_id "Device:C") (at 187.96 194.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2b5ba01d-9749-43c4-af51-c8ffa8ebb65d")(property "Reference" "C621" (at 190.16 193.21 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10n" (at 190.16 195.61 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15195" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL05B103KB5NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "1c642065-e088-46e4-a217-211ea022af77"))(pin "2" (uuid "e34a9b15-8343-47ce-b142-50b7634f93f2"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C621") (unit 1)))))
+(symbol (lib_id "power:GND") (at 187.96 200.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6bfc1df6-5a9a-442e-8c5a-1a1ad3bc7466")(property "Reference" "#PWR725" (at 187.96 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 187.96 204.47 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "a0221245-a1d4-4572-8704-a0083469ba37"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR725") (unit 1)))))
+(symbol (lib_id "Device:R") (at 241.3 184.15 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "012f7e27-89bb-4039-abfe-d5f1529dc077")(property "Reference" "R622" (at 243.5 183.05 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 243.5 185.45 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25900" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4701TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "69da6359-97f2-4197-8f17-f88a594ea259"))(pin "2" (uuid "7843bd92-927a-447e-9067-4358a675a6e3"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R622") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3") (at 241.3 177.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bc92f564-7696-4cd5-aae5-9082a71f8273")(property "Reference" "#PWR726" (at 241.3 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 241.3 173.6 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "33e761e4-d46b-4bef-93ed-06aa09510a69"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR726") (unit 1)))))
+(symbol (lib_id "Device:R") (at 255.27 190.5 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9c9cbd8d-969e-4a56-ba42-7a92a246fc5a")(property "Reference" "R632" (at 255.27 186.3 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 255.27 188.2 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f1019bd3-c6c7-49cb-891a-1138a0a7ab15"))(pin "2" (uuid "09863bfe-bbc4-43b7-b62b-fc0baae48973"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R632") (unit 1)))))
+(symbol (lib_id "Device:C") (at 264.16 194.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d776d094-b612-4ae9-86c2-7ad26891a1ee")(property "Reference" "C622" (at 266.36 193.21 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10n" (at 266.36 195.61 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15195" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL05B103KB5NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f44f08c6-67d0-4c5e-bab7-fe7f330163c4"))(pin "2" (uuid "643b6bdb-90e4-41ff-9a02-21cd31fd3d6d"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C622") (unit 1)))))
+(symbol (lib_id "power:GND") (at 264.16 200.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "298224ab-1aac-466c-a62e-60f4cf2e71fc")(property "Reference" "#PWR727" (at 264.16 200.66 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 264.16 204.47 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "a1272c27-d585-4562-8b53-06004c94600b"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR727") (unit 1)))))
+(symbol (lib_id "Device:R") (at 88.9 219.71 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8a1c0fd6-4e3b-4cb2-b6a3-ebb99fb549cc")(property "Reference" "R623" (at 91.1 218.61 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 91.1 221.01 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25900" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4701TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "e91a66b5-7e02-4d03-a026-f0fa6a58a855"))(pin "2" (uuid "765cf863-b5b7-495b-a715-9faa2ab1f396"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R623") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3") (at 88.9 213.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aab42f9c-d77c-4773-a9e6-a0780fa358ba")(property "Reference" "#PWR728" (at 88.9 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 88.9 209.16 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "1725615a-4b17-44f2-b05c-373f5e595eb9"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR728") (unit 1)))))
+(symbol (lib_id "Device:R") (at 102.87 226.06 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "98f3590d-4922-4c97-b699-eff32e41c362")(property "Reference" "R633" (at 102.87 221.86 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 102.87 223.76 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "58e786df-bbc9-47ac-b318-d1b096bbdcfd"))(pin "2" (uuid "40f9f84c-8994-41a9-b928-b346961a0498"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R633") (unit 1)))))
+(symbol (lib_id "Device:C") (at 111.76 229.87 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "736cc952-4291-4240-b822-67ce28db4970")(property "Reference" "C623" (at 113.96 228.77 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10n" (at 113.96 231.17 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15195" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL05B103KB5NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "0774dc5f-3a72-45e7-9b9f-2a3ad4a3265b"))(pin "2" (uuid "2df7204a-b84e-4642-8f2e-19833f0ce052"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C623") (unit 1)))))
+(symbol (lib_id "power:GND") (at 111.76 236.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4c03a640-a45c-4b18-b3d7-1ff61a2d3f89")(property "Reference" "#PWR729" (at 111.76 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 111.76 240.03 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "bb35817f-d928-4f1a-a58c-f7f45e236e0c"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR729") (unit 1)))))
+(symbol (lib_id "Device:R") (at 165.1 219.71 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b7c815ba-afee-49e7-8ed7-cec2aa9187a8")(property "Reference" "R624" (at 167.3 218.61 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 167.3 221.01 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25900" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4701TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "f8981d1d-5a02-47fa-ba8c-514a59cfdbb3"))(pin "2" (uuid "bf0a9cb1-bebc-4cc9-94b4-efd6c7c3562d"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R624") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3") (at 165.1 213.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3901e38a-1d33-42cc-a567-7c4a9a9d8f87")(property "Reference" "#PWR730" (at 165.1 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 165.1 209.16 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "60ec4ef9-f6c3-4af7-819c-0e9cfd08440e"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR730") (unit 1)))))
+(symbol (lib_id "Device:R") (at 179.07 226.06 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "76a85e38-85aa-4b5c-b4c6-fd18bbfa6351")(property "Reference" "R634" (at 179.07 221.86 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 179.07 223.76 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "a6e78d54-dbeb-451d-9fa4-b2cff2fe22b5"))(pin "2" (uuid "054f2850-6907-42d8-b861-63fb18ea377a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R634") (unit 1)))))
+(symbol (lib_id "Device:C") (at 187.96 229.87 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3e2a52e5-5b27-4d82-ae7b-4979db32d99b")(property "Reference" "C624" (at 190.16 228.77 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10n" (at 190.16 231.17 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15195" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL05B103KB5NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "704ad673-09ec-453b-bbb1-d74c2e0b3def"))(pin "2" (uuid "fad457ff-f89e-42ec-8d5d-f7c2ada7b0f5"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C624") (unit 1)))))
+(symbol (lib_id "power:GND") (at 187.96 236.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7c500ddf-65bd-4d1a-ab76-09e52251fb4c")(property "Reference" "#PWR731" (at 187.96 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 187.96 240.03 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "78ce9744-ff38-41cb-8c33-80d07aebe6d9"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR731") (unit 1)))))
+(symbol (lib_id "Device:R") (at 241.3 219.71 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "146a7923-b656-44f2-8a8d-d95128e615ce")(property "Reference" "R625" (at 243.5 218.61 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7k" (at 243.5 221.01 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C25900" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF4701TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "d20c8b1d-5b5d-4559-848c-1c2acdfc91f2"))(pin "2" (uuid "79f45c15-2334-4e7f-837f-398bc18c8897"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R625") (unit 1)))))
+(symbol (lib_id "ARCI-P4:+3V3") (at 241.3 213.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ceae2605-3305-4197-8e23-5541741368a1")(property "Reference" "#PWR732" (at 241.3 213.36 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "+3V3" (at 241.3 209.16 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "c5f8f43f-8641-4a86-afa8-3899f1cdf99a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR732") (unit 1)))))
+(symbol (lib_id "Device:R") (at 255.27 226.06 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "25061398-663d-4066-8bf8-b0d34cfb720c")(property "Reference" "R635" (at 255.27 221.86 90) (effects (font (size 1.27 1.27))))(property "Value" "1k" (at 255.27 223.76 90) (effects (font (size 1.27 1.27))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C11702" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402WGF1001TCE" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "d5bc5ae0-a623-47d2-8dba-4db00d20d212"))(pin "2" (uuid "8d0b5558-69ed-4f5d-a427-365332c0c35e"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "R635") (unit 1)))))
+(symbol (lib_id "Device:C") (at 264.16 229.87 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0e1e7a14-c7af-421a-a61d-10648ac7d777")(property "Reference" "C625" (at 266.36 228.77 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10n" (at 266.36 231.17 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C15195" (at 0 0 0) (effects (hide yes)))(property "MPN" "CL05B103KB5NNNC" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "a2b0285d-8257-48ba-8d31-bc1d92a15577"))(pin "2" (uuid "4f62cddf-5dd8-456f-8372-1cd174b8c4a5"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C625") (unit 1)))))
+(symbol (lib_id "power:GND") (at 264.16 236.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "120f505c-5d0f-4b3e-99a0-610db90ed688")(property "Reference" "#PWR733" (at 264.16 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 264.16 240.03 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "639bc007-9370-403a-a2cd-c2446f6b4484"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR733") (unit 1)))))
+(symbol (lib_id "ARCI-P4:TPD4E05U06") (at 340.36 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c7b62b52-b1cd-4cc4-baa6-c2794459ee74")(property "Reference" "U601" (at 351.12 173.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "TPD4E05U06" (at 351.12 197.38 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "ARCI-P4:USON-10_TPD4E05U06" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C138714" (at 0 0 0) (effects (hide yes)))(property "MPN" "TPD4E05U06DQAR" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "cfeef9c0-7a42-4d59-92b5-14856fa38cc4"))(pin "2" (uuid "d79b733f-af59-40cc-867f-e2331fb2cdd4"))(pin "4" (uuid "a08c31d8-0575-42bf-b5cb-d7b6e3c5ee20"))(pin "5" (uuid "9450fae8-2e1d-46b5-896a-8b59d244a260"))(pin "10" (uuid "0a7b19df-d29e-4440-8cea-bac6920990ca"))(pin "9" (uuid "b49069b9-ce80-43fc-ac67-4fbba145f97e"))(pin "7" (uuid "12596538-faa7-4baa-9f3f-32bca32f9767"))(pin "6" (uuid "4e30f2cb-3230-41d0-9af2-7191d9ca9f43"))(pin "3" (uuid "e3cdc496-11df-4654-9efe-9a2d9074946a"))(pin "8" (uuid "a394326e-def3-41cb-997f-26ae29b42323"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "U601") (unit 1)))))
+(symbol (lib_id "power:GND") (at 342.9 203.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "52e3b2a2-bb48-46bc-88f9-84d5ce59c875")(property "Reference" "#PWR734" (at 342.9 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 342.9 207.01 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "0d631be9-be9b-405a-8093-0e2b040d5a03"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR734") (unit 1)))))
+(symbol (lib_id "ARCI-P4:TPD4E05U06") (at 340.36 223.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "81a9a84b-295e-4a3a-9268-afdfb2b0be6e")(property "Reference" "U602" (at 351.12 211.76 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "TPD4E05U06" (at 351.12 235.48 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "ARCI-P4:USON-10_TPD4E05U06" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C138714" (at 0 0 0) (effects (hide yes)))(property "MPN" "TPD4E05U06DQAR" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "d163e601-ae0b-48a7-99cf-ba0e669b67fe"))(pin "2" (uuid "8a53f943-3bca-490b-a785-9c8315dd27c4"))(pin "4" (uuid "1efbd266-650f-4db2-a250-9fa67eded2cf"))(pin "5" (uuid "0041fb97-d0d6-4acb-808d-c57a2355a02b"))(pin "10" (uuid "fbf4ab24-f3b0-4d86-bd0b-38b8df5be4cc"))(pin "9" (uuid "8f099535-58db-4903-87ac-cb91cb3995a5"))(pin "7" (uuid "36388201-afb2-4638-bb22-0c727fcd0a18"))(pin "6" (uuid "a0d05e49-3fcb-42f5-883b-4ccc1cd5f632"))(pin "3" (uuid "6d30d430-9ff9-4a8f-be58-b494ef7911c1"))(pin "8" (uuid "c22d1bc3-223c-4dd3-a827-39e78784f4be"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "U602") (unit 1)))))
+(no_connect (at 327.66 220.98) (uuid "b7638741-a895-44fe-90ca-4325d08e5a53"))
+(no_connect (at 353.06 220.98) (uuid "fcc90e0a-9bd9-494f-be60-5ea65420c5f7"))
+(wire (pts (xy 327.66 182.88) (xy 325.12 182.88)) (stroke (width 0) (type default)) (uuid "4634eb66-ba5f-42d9-9635-669a6651e518"))
+(label "DOT_IN" (at 325.12 182.88 180) (effects (font (size 1.1 1.1)) (justify right bottom)) (uuid "e46429da-cbfe-4df0-8a70-068b2e57bfd5"))
+(wire (pts (xy 353.06 182.88) (xy 355.6 182.88)) (stroke (width 0) (type default)) (uuid "4fd4775b-0de4-4467-a728-cb1a1d0cb26d"))
+(label "DOT_IN" (at 355.6 182.88 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "d140c5fa-2286-4e42-9612-62f5889a4325"))
+(symbol (lib_id "power:GND") (at 342.9 241.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ed0bffa4-d43f-4641-b7e9-3d4e0dff779e")(property "Reference" "#PWR735" (at 342.9 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 342.9 245.11 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "02c7555d-ea03-424c-a844-5822a96bcc9a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR735") (unit 1)))))
+(symbol (lib_id "Device:C") (at 147.32 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ad29a04d-33f7-4927-880a-1ce9a874b302")(property "Reference" "C626" (at 149.52 89.07 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1n" (at 149.52 91.47 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1523" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B102K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "c6a1cd22-b643-4c9f-ba21-ad2162437462"))(pin "2" (uuid "28b2e27e-9c03-478c-8676-b77c84d24e91"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C626") (unit 1)))))
+(wire (pts (xy 147.32 86.36) (xy 147.32 83.82)) (stroke (width 0) (type default)) (uuid "81fcee53-31e9-482d-a868-5da1c24bb4af"))
+(label "MIC_GND" (at 147.32 83.82 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "42178a21-a7e6-4744-a10e-479c5a702367"))
+(wire (pts (xy 147.32 93.98) (xy 147.32 96.52)) (stroke (width 0) (type default)) (uuid "880647a7-1f63-4e56-a9c7-c7fbce2ce442"))
+(symbol (lib_id "power:GND") (at 147.32 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1c7f80ec-0f08-472d-aeba-02e242c4795f")(property "Reference" "#PWR953" (at 147.32 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 147.32 100.33 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "956930e1-5d71-4013-a688-211018fb4686"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR953") (unit 1)))))
+(symbol (lib_id "Device:C") (at 165.1 90.17 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9f3232dd-edae-440d-b96a-3772d756acd0")(property "Reference" "C627" (at 167.3 89.07 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1n" (at 167.3 91.47 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1523" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B102K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "0801ef70-b1c8-4a95-bc14-4b79f0795961"))(pin "2" (uuid "8827ac16-7c3a-43c0-8278-00858244dfd3"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C627") (unit 1)))))
+(wire (pts (xy 165.1 86.36) (xy 165.1 83.82)) (stroke (width 0) (type default)) (uuid "9cd3e1ea-2a24-46c8-a1e9-8febe29f20e9"))
+(global_label "MIC1N" (shape bidirectional) (at 165.1 83.82 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "4742a720-bdcc-4f64-99a5-70484fd9beb0") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(wire (pts (xy 165.1 93.98) (xy 165.1 96.52)) (stroke (width 0) (type default)) (uuid "2c8a7bd9-2237-408a-b419-27b7bc8c9960"))
+(symbol (lib_id "power:GND") (at 165.1 96.52 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7a4b20c4-1796-4e0b-a782-3643ff5868bf")(property "Reference" "#PWR954" (at 165.1 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 165.1 100.33 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "2a27619a-7c41-4ea1-ba0e-8b3a5349da8b"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR954") (unit 1)))))
+(symbol (lib_id "Device:C") (at 231.14 58.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0518164a-936c-4d98-bea2-97a0ecf492d7")(property "Reference" "C628" (at 233.34 57.32 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "220p" (at 233.34 59.72 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1530" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B221K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "99403ae9-66d8-4bf8-b3fc-c3fac80a0906"))(pin "2" (uuid "771ab829-707f-49a7-8384-3fe976c0a679"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C628") (unit 1)))))
+(wire (pts (xy 231.14 54.61) (xy 231.14 52.07)) (stroke (width 0) (type default)) (uuid "1fcfbd44-c894-43e3-a057-eb24d28a7a8b"))
+(global_label "MIC1P" (shape bidirectional) (at 231.14 52.07 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "9b045739-08c1-4d08-8e38-84cee82c1b9d") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(wire (pts (xy 231.14 62.23) (xy 231.14 64.77)) (stroke (width 0) (type default)) (uuid "6c8f8b1b-ce4b-4335-9936-3342095ea0d3"))
+(global_label "MIC1N" (shape bidirectional) (at 231.14 64.77 0) (fields_autoplaced yes) (effects (font (size 1.1 1.1)) (justify left)) (uuid "6a411422-3d54-4f86-98e6-50bb69e9f6fb") (property "Intersheetrefs" "" (at 0 0 0) (effects (hide yes))))
+(no_connect (at 327.66 185.42) (uuid "703755a4-0c36-4e75-bdfd-f23da87ed5ba"))
+(no_connect (at 353.06 185.42) (uuid "5e1f0676-20a3-4308-a258-efcedb834886"))
+(no_connect (at 327.66 218.44) (uuid "50b1eb36-4d67-4715-9ebf-a6dd5db13f80"))
+(no_connect (at 353.06 218.44) (uuid "50ea4531-ecdf-48b6-adaf-013a4a064476"))
+(symbol (lib_id "Device:D_Zener") (at 373.38 187.96 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3ae5bb89-65ef-4146-9b63-929caabdb6c6")(property "Reference" "D605" (at 375.98 186.86 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "ESD5Z5.0" (at 375.98 189.26 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-523" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C82044" (at 0 0 0) (effects (hide yes)))(property "MPN" "ESD5Z5.0T1G" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "d7199cd5-6100-4a50-a7d6-0909d29f09a2"))(pin "2" (uuid "b81fb0ac-de9a-4fbe-8353-61f8aa23b401"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "D605") (unit 1)))))
+(wire (pts (xy 373.38 184.15) (xy 373.38 181.61)) (stroke (width 0) (type default)) (uuid "2971779b-ecd8-459a-8f26-d2a11b76baee"))
+(label "PTT_IN" (at 373.38 181.61 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "f3811524-2038-4523-b57d-d598cba8f777"))
+(wire (pts (xy 373.38 191.77) (xy 373.38 194.31)) (stroke (width 0) (type default)) (uuid "091ff2a3-2632-4cfc-870e-1011cde1a5d3"))
+(symbol (lib_id "power:GND") (at 373.38 194.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bf9c4b09-ef45-48a4-b234-0c8d2bb90e34")(property "Reference" "#PWR955" (at 373.38 194.31 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 373.38 198.12 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "958e3f85-34f9-4b93-ba31-98c5c682d2c8"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR955") (unit 1)))))
+(symbol (lib_id "Device:D_Zener") (at 373.38 226.06 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "75ba520c-2af3-4b6a-9e0e-886f9ac125b3")(property "Reference" "D606" (at 375.98 224.96 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "ESD5Z5.0" (at 375.98 227.36 90) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Diode_SMD:D_SOD-523" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C82044" (at 0 0 0) (effects (hide yes)))(property "MPN" "ESD5Z5.0T1G" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "84af1033-51a6-4ab8-a76e-5ea63952fc54"))(pin "2" (uuid "24082af2-2f7f-41c9-8ea3-57f1c1fe3b4a"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "D606") (unit 1)))))
+(wire (pts (xy 373.38 222.25) (xy 373.38 219.71)) (stroke (width 0) (type default)) (uuid "9aafe6d8-9262-41a5-98fb-181c875918a8"))
+(label "KEY_IN" (at 373.38 219.71 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "3b1d039f-5bf5-4560-8ff5-b9f77b20d0dc"))
+(wire (pts (xy 373.38 229.87) (xy 373.38 232.41)) (stroke (width 0) (type default)) (uuid "e6a8f98c-96cb-4442-b746-b4e23626a5ec"))
+(symbol (lib_id "power:GND") (at 373.38 232.41 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "da81f2c1-d20f-43ac-abac-cb59176d74ef")(property "Reference" "#PWR956" (at 373.38 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 373.38 236.22 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "027d74e8-579c-4334-a750-a3d142e5ab74"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR956") (unit 1)))))
+(symbol (lib_id "Device:C") (at 391.16 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a46fde36-983e-4c7c-a8e2-c9a6d73dc53d")(property "Reference" "C630" (at 393.36 186.86 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1n" (at 393.36 189.26 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1523" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B102K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "4fb5953a-98b0-4fd9-b112-72431ef2e308"))(pin "2" (uuid "9a91e158-e7c5-4c66-8b66-38cc97f11e58"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C630") (unit 1)))))
+(wire (pts (xy 391.16 184.15) (xy 391.16 181.61)) (stroke (width 0) (type default)) (uuid "e8578dd6-d2df-4db4-a400-2139ecc2f5a6"))
+(label "PTT_IN" (at 391.16 181.61 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "ee7ce4f3-f704-4a41-8788-c07c40d873b1"))
+(wire (pts (xy 391.16 191.77) (xy 391.16 194.31)) (stroke (width 0) (type default)) (uuid "b21648b1-c8e0-445d-a370-9c8bdd5eaa74"))
+(symbol (lib_id "power:GND") (at 391.16 194.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1d838c9e-a93e-404e-bbf1-7ecf34612814")(property "Reference" "#PWR957" (at 391.16 194.31 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 391.16 198.12 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "3d9fabb2-825f-4173-8324-b60286b95e1f"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR957") (unit 1)))))
+(symbol (lib_id "Device:C") (at 391.16 226.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6cc7622c-3302-4838-972d-aa2b840fb250")(property "Reference" "C629" (at 393.36 224.96 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1n" (at 393.36 227.36 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(property "LCSC" "C1523" (at 0 0 0) (effects (hide yes)))(property "MPN" "0402B102K500NT" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "b96c6e0a-81e7-4503-83e3-8016b73b0e2f"))(pin "2" (uuid "bc431baf-1576-4569-87c2-4051a02ea036"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "C629") (unit 1)))))
+(wire (pts (xy 391.16 222.25) (xy 391.16 219.71)) (stroke (width 0) (type default)) (uuid "494bbc02-973d-4fa6-9876-11d75b1ab2e8"))
+(label "UP_IN" (at 391.16 219.71 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "00737a49-00ca-467c-80db-58656f5e28eb"))
+(wire (pts (xy 391.16 229.87) (xy 391.16 232.41)) (stroke (width 0) (type default)) (uuid "3686045b-e45d-460d-8990-4692fc3e8179"))
+(symbol (lib_id "power:GND") (at 391.16 232.41 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3147390b-36fa-4233-ab4b-0d122ab3f616")(property "Reference" "#PWR958" (at 391.16 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "GND" (at 391.16 236.22 0) (effects (font (size 1.1 1.1))))(property "Footprint" "" (at 0 0 0) (effects (hide yes)))(property "Datasheet" "" (at 0 0 0) (effects (hide yes)))(pin "1" (uuid "5f4ddb95-5be1-48e8-bc30-4cc5b0007f4f"))(instances (project "ARCI-P4-CHIP" (path "/3109c226-48c0-4edb-97c2-b6af43e1115b/87b16a1e-80fe-47ba-8bde-e2fe8f806ba0" (reference "#PWR958") (unit 1)))))
+(text "D605 at J5, D606 at J7, C629 and C630 at J4" (exclude_from_sim no) (at 325 247 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "568e8e06-ba6a-43e9-bfd3-fea9a4cc9bb5"))
+(text "C626 at the plug, C627 and C628 at the codec: radio filter" (exclude_from_sim no) (at 132 104 0) (effects (font (size 1.4 1.4)) (justify left top)) (uuid "07d2f9a7-4721-4d85-acc2-a096be8283b3"))
+)
