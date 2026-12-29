@@ -18778,9 +18778,9 @@
 			(uuid "68246ab4-94f7-44d8-bedd-afec669b0f89")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/ARCI-P4.3dshapes/ESP32-C5-MINI-1U.step"
+		(model "${KIPRJMOD}/ARCI-P4.3dshapes/ESP32-C5-MINI-1U_simple.step"
 			(offset
-				(xyz -7.7 -7.7 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)

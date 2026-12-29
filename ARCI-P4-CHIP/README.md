@@ -2,13 +2,13 @@
 
 ESP32-P4 board for the ARCI enclosure with an ESP32-C5 for Wi-Fi 6 (2.4 and 5 GHz): MIPI DSI display, audio, microphone, PTT and CW keying. 63 x 94 mm, 4 layers, all parts on top. JLCPCB had every part in stock on 2026-12-28, so they can solder the whole board and nothing has to be sent to them.
 
-The older board in `../ARCI-P4` uses a ready-made Waveshare module instead. JLCPCB does not stock that module. Plug types, pin order and screw holes are the same on both boards, but J3, J5-J9, J11 and J13 stand in other places here.
+An older design, ARCI-P4, uses a ready-made Waveshare module instead. It is not published. JLCPCB does not stock that module. Plug types, pin order and screw holes are the same on both boards, but J3, J5-J9, J11 and J13 stand in other places here.
 
 **Status: design complete, not yet built. Close the open points below before ordering.**
 
 ![top](docs/top.png) ![bottom](docs/bottom.png)
 
-All fitted parts have a 3D model. The models of U1, J1 (USB-C), J4, J10 and the two buttons were drawn by script and are simplified: use them for pictures, not for exact clearances. The text on U1 is not the real chip marking. J12 and J14 are not fitted and show only their pads. U301 (the ESP32-C5) is on the left edge, above J10.
+All fitted parts have a 3D model. The models of U1, U301, J1 (USB-C), J4, J10 and the two buttons were drawn by script and are simplified: use them for pictures, not for exact clearances. The text on U1 is not the real chip marking. J12 and J14 are not fitted and show only their pads. U301 (the ESP32-C5) is on the left edge, above J10.
 
 ## Open points before ordering
 
