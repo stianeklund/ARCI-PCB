@@ -68,6 +68,8 @@ Both were exported from the present board on 29 Dec 2026. Five parts show only t
 
 Pin 1 has the pad with corners, the other pads are round or oval. **Until 29 December 2026 the tables for J4 to J9, J12, J14 and J15 had a wrong pin order.** The boards themselves did not change there. Check any cable that you made from the old tables.
 
+[ARCI-SMT layout (ECAD Forge)](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fstianeklund%2FARCI-PCB%2Fblob%2Fmaster%2FARCI%2FARCI-SMT.kicad_pcb&view=pcb)
+
 ### J3 - VFO Encoder
 
 From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: pin 4 is next to the printed `J3`, pin 1 is at the J16 end. Wire colours are those of the Nidec RMS20-250-201-1. No protection on the board: check the plug before you connect it.
