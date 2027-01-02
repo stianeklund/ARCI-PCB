@@ -5259,7 +5259,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5948099"
+		(property "LCSC" "C25905"
 			(at 16.002 49.53 0)
 			(effects
 				(font
@@ -5418,7 +5418,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5948099"
+		(property "LCSC" "C25905"
 			(at 72.644 55.88 0)
 			(effects
 				(font
@@ -7240,7 +7240,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5948099"
+		(property "LCSC" "C25905"
 			(at 71.374 151.13 0)
 			(effects
 				(font
@@ -7334,7 +7334,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5948099"
+		(property "LCSC" "C25905"
 			(at 14.732 148.59 0)
 			(effects
 				(font

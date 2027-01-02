@@ -135,5 +135,5 @@ Open:
 - The centre pads of U7 and U8 (TCA8418) are not connected, as on the old board. The TI datasheet (SCPS215G) does not say what they should be connected to.
 - J11 (radio) has no ESD part at the connector, as on the old board.
 - Measure +5V and the encoder, see item 5.
-- Stock: every part was in stock at JLCPCB on 2 Jan 2027. Lowest: C601937 (J9), 908. R9 to R12 are 5.1K in the schematic, but C5948099 is a 5.0 kohm 0.1 % part, as on the old board. That is within the 10 % that USB-C allows.
+- Stock: every part was in stock at JLCPCB on 2 Jan 2027. Lowest: C601937 (J9), 908. R9 to R12 changed to C25905 (5.1 kohm 1 %, 0402) on both boards on 2 Jan 2027. The number before, C5948099, is a 5.0 kohm part.
 - Not checked: real plug bodies, the antenna cable, the heat of U1.
