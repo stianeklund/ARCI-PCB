@@ -29,21 +29,28 @@ The F1 to F6 board stays as it is. If you fit the status light, add the wire wit
 
 The left key board has a place for a WS2812B-Mini-V6 status LED (D11), left of POWER. Fit it by hand only after a loose LED passes the bench test at 3.3 V and 3.1 V with the intended firmware. You can order KeyL with D11 left off. The keys work without it.
 
-## Sockets
+## Rear board
+
+The one to order is the simple board, rev 4S. It has two 3.5 mm jacks (PTT and KEY) and two USB-C sockets (PC and 5 V charger). Its sockets, inner plugs and power limits are in its [README](rear_io_simple/README.md).
+
+![Simple rear board](rear_io_simple/pictures/board_rear_simple_top.png)
+![Simple rear board in 3D](rear_io_simple/pictures/board_rear_simple_3d.png)
+
+## Large rear board (draft, for the RRC-1258)
+
+Not part of the ESP32-P4 setup. The sockets, plugs and notes in this section apply to this board only.
+
+![Large rear board](pictures/board_rear_top.png)
+![Large rear board in 3D](pictures/board_rear_3d.png)
 
 | Name on the rear plate | Type | Goes to |
 |---|---|---|
 | RADIO 6-PIN | RJ12, 6 pins. The only RJ12 in the unit | COM0 of the RRC-1258 |
 | COM1, option | DE-9 | COM port of a TS-590, or COM1 of the RRC-1258. Not needed when all goes over COM0 |
 | MIC | RJ45. Not a network socket: never connect it to a network switch | MIC of the RRC-1258 |
-| MIC, on the front | RJ45 | your microphone, Kenwood pin order only |
+| MIC, on the front (mic board) | RJ45 | your microphone, Kenwood pin order only |
 
 An RJ12 plug also goes into any RJ45 socket. So never put the COM0 cable into a MIC socket: it brings 8 V to a microphone line.
-
-## Rear board
-
-![Rear board](pictures/board_rear_top.png)
-![Rear board in 3D](pictures/board_rear_3d.png)
 
 **Rev 4, draft, not for order.** It holds the fixes from the review of rev 2 and passes the checks in KiCad. It fits in the 3D model of the case, if the pins of H9 and H10 are cut short. The factory files are in [DRAFT_NOT_FOR_ORDER](rear_io/fab/DRAFT_NOT_FOR_ORDER). Rev 1, 2 and 3 were never ordered. New since rev 1:
 

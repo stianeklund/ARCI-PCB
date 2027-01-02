@@ -2,7 +2,7 @@
 
 Collect changes here. They are not worth a new board on their own.
 
-- [ ] **4-pin USB plugs.** Add two JST XH 4-pin headers beside the USB-C sockets J1 (UART, through the CH340C) and J2 (native USB of the ESP32-S3), so that the leads from the Rev 4 rear board (H1, H2) need no USB-C plugs.
+- [ ] **4-pin USB plugs.** Add two JST XH 4-pin headers beside the USB-C sockets J1 (UART, through the CP2102N) and J2 (native USB of the ESP32-S3), so that the leads from the Rev 4 rear board (H1, H2) need no USB-C plugs.
   - Same pin order as on the rear board: 1 = 5 V, 2 = D-, 3 = D+, 4 = GND.
   - Keep J1 and J2 for work on the bench. Header and socket share one USB line, so never connect both at the same time. Decide how to prevent this: a choice of fitted parts, or a clear marking.
   - Keep the ESD parts U3 and U4 in the line. Route D+ and D- as a pair with no long branch to the unused connector.
@@ -17,7 +17,7 @@ Collect changes here. They are not worth a new board on their own.
   - **UARTs, J11 (radio) and J13 (display):** a series resistor on each RX and TX (330 ohm to 1 kohm is no problem at 57600 baud), and clamping to 3.3 V and GND. This is for two outputs connected together, 5 V signals, and a board without power being fed through its signal pins. **J11 is done, 29 Dec 2026:** the radio is connected only through 5 V TTL, so J11 has a 5 V output buffer (U11, 220 ohm in series) and an input buffer that accepts 5 V (U12, 1 kohm in series). It does not survive RS-232. `RX`, `TX`, `GND` and `5V TTL` are printed at J11. J13 is still open.
   - **Print on the board:** signal name at every pin (for example `GND`, `3V3`, `A`, `B`, `RX IN`, `TX OUT`) and a clear pin 1 mark. This costs nothing and prevents most mistakes.
   - Check the other plugs that carry 3.3 V (J5, J7, J8 and others) and the ARCI-P4 board for the same problem.
-- [ ] **README pin tables.** J3, J11 and J13 were corrected from the ARCI-SMT layout on 28 Dec 2026. The other tables come from an older schematic and J4 and J5 do not match the layout: check all of them before anybody wires from them.
+- [x] **README pin tables.** Done 29 Dec 2026. The connector tables in the README now come from the ARCI-SMT board file.
 
 # To do later: firmware for the Rev 4 boards (ARCI repository)
 
