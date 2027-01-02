@@ -4,7 +4,13 @@ This is the 1.1 revision of the ARCI PCB. It's also my first ever attempt at cre
 I opted fo the ESP32-S3-WROOM-1U. This allowed me to not have to worry too much about having to deal with the cutout for the strip antenna. 
 Since this board was to be mounted in an enclosure anyways, I wanted to be able to hook up an external antenna.
 
-First revision had some mistakes such as D+ and D- from the UART chip being labeled wrong, along with a few other minor mistakes.
+First revision (November 2025) had some mistakes. Four pairs of lines were swapped, all corrected in 1.1:
+
+- USB D+ and D- between the ESD chip (U4) and the UART chip (U5)
+- SDA and SCL at the keypad controller U8
+- RX and TX between the UART chip (U5) and the ESP32
+- Reset (`CHIP_PU`) and boot (`GPIO0`) at R5 and R6, next to the auto-reset transistors
+
 Try to avoid using global labels everywhere in KiCad, it will fool you and the DRC. :P
 
 The PCB is a 4 layer board that is designed to piggy back on the Sunton ESP32-8048S050C 5" display.
@@ -45,7 +51,7 @@ Power:
 
 ### ARCI-SMT
 
-The pictures were exported on 25 January 2026, so the changes made since then are not in them. The first revision is from November 2025.
+The pictures show revision 1.1, exported on 25 January 2026. It has the fixes for the mistakes in the first revision from November 2025. Changes made after January 2026 are not in the pictures.
 
 ![ARCI-SMT top](docs/arci-smt-top.svg)
 ![ARCI-SMT bottom](docs/arci-smt-bottom.svg)
