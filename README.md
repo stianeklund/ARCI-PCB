@@ -230,11 +230,25 @@ From the ARCI-SMT layout. Text on the board upright, USB-C sockets on the left: 
 
 ## License
 
-GNU General Public License v3.0 or later
+Copyright 2026 Stian Eklund
 
-### Symbols and footprints from others
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
 
-- [KiCad libraries](https://www.kicad.org/libraries/license/): most parts. CC BY-SA 4.0 with the KiCad exception.
+You may redistribute and modify this source and make products using it under the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source location: https://github.com/stianeklund/ARCI-PCB
+
+As per CERN-OHL-S v2 section 4, should You produce hardware based on this source, You must where practicable maintain the Source Location visible on the external case of the Gizmo or other product you make.
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+### Symbols, footprints and 3D models from others
+
+These files and parts come from others and keep their own licences.
+
+- [KiCad libraries](https://www.kicad.org/libraries/license/): most parts, including the footprints copied into the project libraries under `rev4/` and the 3D models of resistors, capacitors and box headers there. CC BY-SA 4.0 with the KiCad exception.
 - [SnapEDA / SnapMagic](https://support.snapmagic.com/en/articles/2957814-what-is-the-license-for-symbols-and-footprints): the key switches TL3301 and TL1105, the TCA8418RTWR and the USB-C socket TYPE-C-31-M-12. CC BY-SA 4.0 with the Design Exception 1.0.
 - The ESP32-S3 module: [Espressif KiCad library](https://github.com/espressif/kicad-libraries).
-- The older ARCI-Breakout board and parts of the main board schematic: symbols and breakout footprints from Adafruit.
+- Adafruit: the symbols and breakout footprints of the older ARCI-Breakout board, and `ARCI/ARCI-eagle-import.kicad_sym`, which appears to be converted from Adafruit EAGLE files (no schematic uses it now). Adafruit publishes its breakout board designs under Creative Commons Attribution-ShareAlike (designed by Limor Fried/Ladyada for Adafruit Industries).
