@@ -1,0 +1,26 @@
+(version 1)
+# Extra design rules for the compact board. They run with the normal DRC (Inspect > Design Rules Checker).
+# Each rule catches one real fault that the standard check does not look for.
+
+# Copper on L2 cuts the ground that every signal returns through. Zones and vias are allowed, tracks are not.
+(rule "ground_plane_no_tracks"
+  (condition "A.Type == 'Track'")
+  (layer "In1.Cu")
+  (constraint disallow track))
+(rule "supply_plane_no_tracks"
+  (condition "A.Type == 'Track'")
+  (layer "In2.Cu")
+  (constraint disallow track))
+
+# Supply tracks may not shrink to signal width by accident. KiCad does not check the net class width.
+(rule "power_width_5V"
+  (condition "A.Type == 'Track' && (A.NetName == '+5V' || A.NetName == 'J3 5V' || A.NetName == 'J18 3V3')")
+  (constraint track_width (min 0.3mm)))
+(rule "power_width_3V3"
+  (condition "A.Type == 'Track' && A.NetName == 'ESP_3.3VIN'")
+  (constraint track_width (min 0.25mm)))
+
+# JLCPCB needs 0.2 mm from an unplated hole to copper. Keep the ground fill 0.3 mm away, so that we do not sit on the limit.
+(rule "fill_to_unplated_hole"
+  (condition "A.Pad_Type == 'NPTH, mechanical' && B.Type == 'Zone'")
+  (constraint hole_clearance (min 0.3mm)))
