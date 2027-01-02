@@ -45,7 +45,7 @@ Power:
 
 ### ARCI-SMT
 
-The pictures show the first boards (January 2026).
+The pictures were exported on 25 January 2026, so the changes made since then are not in them. The first revision is from November 2025.
 
 ![ARCI-SMT top](docs/arci-smt-top.svg)
 ![ARCI-SMT bottom](docs/arci-smt-bottom.svg)
